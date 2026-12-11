@@ -995,58 +995,12 @@
       "menu_urls": [],
       "chain": "CHICHA San Chen",
       "ids": {
-        "osm": "node/5327686999",
+        "osm": null,
         "fsq": null,
         "google_place_id": null
       },
       "status": "open",
-      "hours": {
-        "sun": [
-          [
-            "12:00",
-            "20:30"
-          ]
-        ],
-        "mon": [
-          [
-            "12:00",
-            "20:30"
-          ]
-        ],
-        "tue": [
-          [
-            "12:00",
-            "20:30"
-          ]
-        ],
-        "wed": [
-          [
-            "12:00",
-            "20:30"
-          ]
-        ],
-        "thu": [
-          [
-            "12:00",
-            "20:30"
-          ]
-        ],
-        "fri": [
-          [
-            "12:00",
-            "21:30"
-          ]
-        ],
-        "sat": [
-          [
-            "12:00",
-            "21:30"
-          ]
-        ],
-        "source_url": "https://www.openstreetmap.org/node/5327686999",
-        "confidence": 0.7,
-        "checked": "2026-12-11"
-      },
+      "hours": null,
       "signature_drink": {
         "name": "Fresh Milk with Brown Sugar Boba",
         "why": "Named a favorite by Visit Bellevue",

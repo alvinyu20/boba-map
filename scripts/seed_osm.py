@@ -52,6 +52,15 @@ def query():
 out center tags;"""
 
 
+def dist_m(lat1, lng1, lat2, lng2):
+    import math
+    r = 6371000
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lng2 - lng1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
 DAY = {"Mo": "mon", "Tu": "tue", "We": "wed", "Th": "thu", "Fr": "fri", "Sa": "sat", "Su": "sun"}
 ORDER = list(DAY)
 
@@ -112,15 +121,20 @@ def main():
         housenumber = tags.get("addr:housenumber", "")
         shop = by_osm.get(osm_id)
         if not shop:
+            # A name match alone is NOT enough: chains have many branches and OSM keeps stale POIs
+            # after shops move. Require the same street number, or being within 250 m of our pin.
             best, score = None, 0.0
             for s in shops:
-                sc = difflib.SequenceMatcher(None, norm_name(name), norm_name(s["name"])).ratio()
-                if housenumber and housenumber in s["address"]:
-                    sc += 0.25
-                if sc > score:
-                    best, score = s, sc
-            if score >= 0.95 or (score >= 0.75 and housenumber and best and housenumber in best["address"]):
-                shop = best
+                sim = difflib.SequenceMatcher(None, norm_name(name), norm_name(s["name"])).ratio()
+                if sim < 0.75:
+                    continue
+                same_number = bool(housenumber) and re.search(rf"(^|\D){re.escape(housenumber)}(\D|$)", s["address"]) is not None
+                near = s.get("lat") is not None and dist_m(lat, lng, s["lat"], s["lng"]) <= 250
+                far = s.get("lat") is not None and dist_m(lat, lng, s["lat"], s["lng"]) > 1000
+                if (same_number and not far) or near:
+                    if sim > score:
+                        best, score = s, sim
+            shop = best
         if shop:
             matched += 1
             shop["ids"]["osm"] = osm_id
