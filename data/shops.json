@@ -5303,7 +5303,7 @@
         "fsq": null,
         "google_place_id": null
       },
-      "status": "open",
+      "status": "unverified",
       "hours": null,
       "signature_drink": {
         "name": "Mango Pomelo Sago",
@@ -5345,7 +5345,7 @@
         }
       ],
       "quality_notes": "",
-      "internal_notes": "",
+      "internal_notes": "OpenStreetMap now lists a business called \"Sweet You\" at 509 Broadway E, so Timeless Tea may have closed or been replaced. The newest source for Timeless at this address is a 2022 review. Verify.",
       "last_menu_scan": "2026-12-11",
       "notes": "",
       "geocode": {
