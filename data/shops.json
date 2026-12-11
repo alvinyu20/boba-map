@@ -4091,8 +4091,8 @@
       "region": "seattle",
       "neighborhood": "Capitol Hill",
       "address": "125 Broadway E, Seattle, WA 98102",
-      "lat": null,
-      "lng": null,
+      "lat": 47.619578,
+      "lng": -122.321059,
       "website": null,
       "menu_urls": [
         "https://toasttab.com/local/order/dont-yell-at-me-capitol-hill-125-broadway-east/r-e3ea1bff-9d0e-4902-8e8d-7da3b594cf3e"
@@ -4227,7 +4227,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "125 Broadway E, Seattle, WA 98102",
+        "precision": "address",
+        "match": "125, Broadway East, Madison Valley, Capitol Hill, Seattle, King County, Washington, 98102, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sea-0024",
@@ -5006,8 +5013,8 @@
       "region": "seattle",
       "neighborhood": "Chinatown–International District",
       "address": "519 6th Ave S, Seattle, WA 98104",
-      "lat": null,
-      "lng": null,
+      "lat": 47.597665,
+      "lng": -122.326561,
       "website": "https://oasisteazone.com",
       "menu_urls": [
         "https://order.online/store/oasis-tea-zone-185988"
@@ -5106,7 +5113,14 @@
       "quality_notes": "Per the shop's own menu: tea is fresh-brewed, but the traditional milk tea uses non-dairy creamer.",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "519 6th Ave S, Seattle, WA 98104",
+        "precision": "address",
+        "match": "Oasis Tea Zone, 519, 6th Avenue South, Chinatown, Chinatown International District, Seattle, King County, Washington, 98104, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sea-0031",
@@ -5115,8 +5129,8 @@
       "region": "seattle",
       "neighborhood": "Lower Queen Anne / Uptown",
       "address": "518 1st Ave N, Seattle, WA 98109",
-      "lat": null,
-      "lng": null,
+      "lat": 47.623898,
+      "lng": -122.355207,
       "website": null,
       "menu_urls": [],
       "chain": "Rabbit Rabbit Tea",
@@ -5193,7 +5207,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "518 1st Ave N, Seattle, WA 98109",
+        "precision": "address",
+        "match": "Rabbit Rabbit, 518, 1st Avenue North, Uptown, Belltown, Seattle, King County, Washington, 98109, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sea-0032",
@@ -5202,8 +5223,8 @@
       "region": "seattle",
       "neighborhood": "University District",
       "address": "1000 NE 50th St, Seattle, WA 98105",
-      "lat": null,
-      "lng": null,
+      "lat": 47.665271,
+      "lng": -122.317187,
       "website": null,
       "menu_urls": [],
       "chain": "Timeless Tea",
@@ -5256,7 +5277,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "1000 NE 50th St, Seattle, WA 98105",
+        "precision": "address",
+        "match": "Timeless Tea, 1000, Northeast 50th Street, University Heights, University District, Seattle, King County, Washington, 98105, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sea-0033",
@@ -5265,8 +5293,8 @@
       "region": "seattle",
       "neighborhood": "Capitol Hill",
       "address": "509 Broadway E, Seattle, WA 98102",
-      "lat": null,
-      "lng": null,
+      "lat": 47.623514,
+      "lng": -122.321113,
       "website": null,
       "menu_urls": [],
       "chain": "Timeless Tea",
@@ -5319,7 +5347,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "509 Broadway E, Seattle, WA 98102",
+        "precision": "address",
+        "match": "Sweet You, 509, Broadway East, Madison Valley, Capitol Hill, Seattle, King County, Washington, 98102, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sea-0034",
@@ -5328,8 +5363,8 @@
       "region": "seattle",
       "neighborhood": "Capitol Hill",
       "address": "1416 10th Ave, Seattle, WA 98122",
-      "lat": null,
-      "lng": null,
+      "lat": 47.61336,
+      "lng": -122.319208,
       "website": "https://thedriptea.com",
       "menu_urls": [],
       "chain": "Drip Tea",
@@ -5406,7 +5441,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "1416 10th Ave, Seattle, WA 98122",
+        "precision": "address",
+        "match": "Drip Tea, 1416, 10th Avenue, Madison Valley, First Hill, Seattle, King County, Washington, 98122, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sea-0035",
@@ -6357,7 +6399,7 @@
       "name_zh": null,
       "region": "seattle",
       "neighborhood": "Belltown",
-      "address": null,
+      "address": "100 4th Avenue North, Seattle, WA 98109",
       "lat": 47.61919,
       "lng": -122.348588,
       "website": null,
@@ -6380,7 +6422,8 @@
         "source": "osm",
         "osm_id": "node/11121098505",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sea-0049",
@@ -6490,7 +6533,7 @@
       "name_zh": null,
       "region": "seattle",
       "neighborhood": "Chinatown–International District",
-      "address": null,
+      "address": "1043 South Jackson Street, Seattle, WA 98104",
       "lat": 47.598818,
       "lng": -122.317639,
       "website": null,
@@ -6576,7 +6619,8 @@
         "source": "osm",
         "osm_id": "node/12152819101",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sea-0052",
@@ -7514,7 +7558,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "",
-      "address": null,
+      "address": "Northwest Gilman Boulevard, Issaquah, WA 98129",
       "lat": 47.540717,
       "lng": -122.040081,
       "website": "https://bobaeusa.com",
@@ -7776,7 +7820,8 @@
         "source": "osm",
         "osm_id": "node/13657469601",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0006",
@@ -7784,7 +7829,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "",
-      "address": null,
+      "address": "15745 Northeast 36th Street, Redmond, WA 98052",
       "lat": 47.641729,
       "lng": -122.130049,
       "website": "https://bobaeusa.com",
@@ -8034,7 +8079,8 @@
         "source": "osm",
         "osm_id": "node/13728665376",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0007",
@@ -8953,8 +8999,8 @@
       "region": "eastside",
       "neighborhood": "Downtown Bellevue",
       "address": "550 106th Ave NE, Suite 150, Bellevue, WA 98004",
-      "lat": null,
-      "lng": null,
+      "lat": 47.6152,
+      "lng": -122.198282,
       "website": null,
       "menu_urls": [],
       "chain": "Don't Yell At Me",
@@ -9087,7 +9133,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "550 106th Ave NE, Bellevue, WA 98004",
+        "precision": "address",
+        "match": "LA Fitness, 550, 106th Avenue Northeast, Bellevue, King County, Washington, 98004, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "est-0016",
@@ -10130,7 +10183,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Crossroads",
-      "address": null,
+      "address": "1645 140th Avenue Northeast, Bellevue, WA 98005",
       "lat": 47.626333,
       "lng": -122.154822,
       "website": "https://www.happylemonusa.com/",
@@ -10268,7 +10321,8 @@
         "source": "osm",
         "osm_id": "node/3889833973",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0026",
@@ -10276,7 +10330,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Redmond",
-      "address": null,
+      "address": "17181 Redmond Way, Redmond, WA 98052",
       "lat": 47.670287,
       "lng": -122.111144,
       "website": "https://www.happylemonusa.com/",
@@ -10368,7 +10422,8 @@
         "source": "osm",
         "osm_id": "node/9791566415",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0027",
@@ -10522,7 +10577,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Downtown Bellevue",
-      "address": null,
+      "address": "11004 Northeast 11th Street, Bellevue, WA 98009",
       "lat": 47.620488,
       "lng": -122.193442,
       "website": null,
@@ -10614,7 +10669,8 @@
         "source": "osm",
         "osm_id": "node/5877710285",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0029",
@@ -10622,7 +10678,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Bothell / Kenmore",
-      "address": null,
+      "address": "Northeast 191st Street, Bothell, WA 98011",
       "lat": 47.76577,
       "lng": -122.211313,
       "website": null,
@@ -10714,7 +10770,8 @@
         "source": "osm",
         "osm_id": "node/6629289632",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0030",
@@ -11000,7 +11057,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Bellevue Square",
-      "address": null,
+      "address": "575 Northeast 8th Street, Bellevue, WA 98004",
       "lat": 47.615794,
       "lng": -122.204629,
       "website": null,
@@ -11040,7 +11097,8 @@
         "source": "osm",
         "osm_id": "node/12615220498",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0033",
@@ -11048,7 +11106,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Crossroads",
-      "address": null,
+      "address": "156th Avenue Northeast, Bellevue, WA 98007",
       "lat": 47.61887,
       "lng": -122.131041,
       "website": "https://www.mochinut.com/",
@@ -11134,7 +11192,8 @@
         "source": "osm",
         "osm_id": "way/146133010",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0034",
@@ -11142,7 +11201,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Crossroads",
-      "address": null,
+      "address": "Crossroads Place, Bellevue, WA 98008",
       "lat": 47.6191,
       "lng": -122.130495,
       "website": null,
@@ -11165,7 +11224,8 @@
         "source": "osm",
         "osm_id": "way/457863509",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0035",
@@ -11204,7 +11264,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Bellevue Square",
-      "address": null,
+      "address": "575 Northeast 4th Street, Bellevue, WA 98004",
       "lat": 47.614996,
       "lng": -122.204066,
       "website": null,
@@ -11227,7 +11287,8 @@
         "source": "osm",
         "osm_id": "node/9480333525",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0037",
@@ -11266,7 +11327,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Factoria",
-      "address": null,
+      "address": "Factoria Square Mall Southeast, Bellevue, WA 98006",
       "lat": 47.573918,
       "lng": -122.171913,
       "website": "https://t4seattle.com",
@@ -11289,7 +11350,8 @@
         "source": "osm",
         "osm_id": "node/9480378422",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0039",
@@ -11328,7 +11390,7 @@
       "name_zh": null,
       "region": "eastside",
       "neighborhood": "Woodinville",
-      "address": null,
+      "address": "11317 Northeast 175th Street, Woodinville, WA 98072",
       "lat": 47.753864,
       "lng": -122.161143,
       "website": null,
@@ -11351,7 +11413,8 @@
         "source": "osm",
         "osm_id": "node/12368903432",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "est-0041",
@@ -12142,8 +12205,8 @@
       "region": "southside",
       "neighborhood": "Downtown Kent",
       "address": "221 Washington Ave N, Kent, WA 98032",
-      "lat": null,
-      "lng": null,
+      "lat": 47.382598,
+      "lng": -122.247938,
       "website": "https://thedriptea.com",
       "menu_urls": [],
       "chain": "Drip Tea",
@@ -12220,7 +12283,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": "2026-12-11",
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "221 Washington Ave N, Kent, WA 98032",
+        "precision": "address",
+        "match": "221, Washington Avenue North, Downtown, Kent, King County, Washington, 98032, United States",
+        "checked": "2026-12-11"
+      }
     },
     {
       "id": "sth-0008",
@@ -12520,7 +12590,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Kent",
-      "address": null,
+      "address": "10216 Southeast 256th Street, Kent, WA 98030",
       "lat": 47.373123,
       "lng": -122.204032,
       "website": "https://www.happylemonusa.com/",
@@ -12612,7 +12682,8 @@
         "source": "osm",
         "osm_id": "node/4760075925",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0011",
@@ -12766,7 +12837,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Southcenter",
-      "address": null,
+      "address": "100 Andover Park West, Tukwila, WA 98188",
       "lat": 47.459665,
       "lng": -122.253513,
       "website": null,
@@ -12904,7 +12975,8 @@
         "source": "osm",
         "osm_id": "node/6644829985",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0013",
@@ -13097,7 +13169,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Southcenter",
-      "address": null,
+      "address": "61st Place South, Tukwila, WA 98188",
       "lat": 47.45812,
       "lng": -122.258862,
       "website": null,
@@ -13137,7 +13209,8 @@
         "source": "osm",
         "osm_id": "way/502537482",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0017",
@@ -13176,7 +13249,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Southcenter",
-      "address": null,
+      "address": "2800 Southcenter Parkway, Seattle, WA 98188",
       "lat": 47.458234,
       "lng": -122.258272,
       "website": null,
@@ -13199,7 +13272,8 @@
         "source": "osm",
         "osm_id": "node/4929856341",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0019",
@@ -13284,7 +13358,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Southcenter",
-      "address": null,
+      "address": "2800 Southcenter Parkway, Seattle, WA 98188",
       "lat": 47.459062,
       "lng": -122.256238,
       "website": null,
@@ -13307,7 +13381,8 @@
         "source": "osm",
         "osm_id": "node/4928332709",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0021",
@@ -13392,7 +13467,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Southcenter",
-      "address": null,
+      "address": "61st Place South, Tukwila, WA 98188",
       "lat": 47.458832,
       "lng": -122.259375,
       "website": null,
@@ -13415,7 +13490,8 @@
         "source": "osm",
         "osm_id": "way/502330053",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0023",
@@ -13423,7 +13499,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Downtown Kent",
-      "address": null,
+      "address": "232 Washington Avenue South, Kent, WA 98032",
       "lat": 47.379589,
       "lng": -122.245888,
       "website": null,
@@ -13446,7 +13522,8 @@
         "source": "osm",
         "osm_id": "node/3595586278",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0024",
@@ -13485,7 +13562,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Downtown Renton",
-      "address": null,
+      "address": "South 2nd Street, Renton, WA 98055",
       "lat": 47.480975,
       "lng": -122.214787,
       "website": null,
@@ -13554,7 +13631,8 @@
         "source": "osm",
         "osm_id": "node/12077654724",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0026",
@@ -13562,7 +13640,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Kent",
-      "address": null,
+      "address": "321 Ramsay Way, Kent, WA 98032",
       "lat": 47.383803,
       "lng": -122.234999,
       "website": null,
@@ -13585,7 +13663,8 @@
         "source": "osm",
         "osm_id": "node/12677609357",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0027",
@@ -13593,7 +13672,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Southcenter",
-      "address": null,
+      "address": "61st Place South, Tukwila, WA 98188",
       "lat": 47.45824,
       "lng": -122.25676,
       "website": null,
@@ -13616,7 +13695,8 @@
         "source": "osm",
         "osm_id": "way/502329978",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0028",
@@ -13686,7 +13766,7 @@
       "name_zh": null,
       "region": "southside",
       "neighborhood": "Tukwila / Riverton",
-      "address": null,
+      "address": "Air Cargo Road, SeaTac, WA 98158",
       "lat": 47.445609,
       "lng": -122.299859,
       "website": null,
@@ -13709,7 +13789,8 @@
         "source": "osm",
         "osm_id": "way/700704146",
         "checked": "2026-12-11"
-      }
+      },
+      "address_source": "nominatim-reverse (approximate)"
     },
     {
       "id": "sth-0031",
