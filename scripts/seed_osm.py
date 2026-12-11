@@ -13,7 +13,30 @@ import urllib.request
 
 from common import load, save, region_for, norm_name, REGIONS, USER_AGENT
 
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS_MIRRORS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+]
+
+
+def fetch_overpass(q):
+    """Public Overpass servers are often overloaded (502/504/429): retry with backoff across mirrors."""
+    import time
+    last = None
+    for attempt in range(3):
+        for url in OVERPASS_MIRRORS:
+            try:
+                req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(),
+                                             headers={"User-Agent": USER_AGENT})
+                with urllib.request.urlopen(req, timeout=150) as r:
+                    print(f"Overpass OK via {url}")
+                    return json.load(r)["elements"]
+            except Exception as e:
+                last = e
+                print(f"Overpass {url} failed: {e}")
+        time.sleep(20 * (attempt + 1))
+    raise RuntimeError(f"All Overpass mirrors failed: {last}")
 
 
 def query():
@@ -69,10 +92,7 @@ def parse_hours(oh):
 
 
 def main():
-    req = urllib.request.Request(OVERPASS, data=urllib.parse.urlencode({"data": query()}).encode(),
-                                 headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        elements = json.load(r)["elements"]
+    elements = fetch_overpass(query())
     today = datetime.date.today().isoformat()
     doc = load("shops.json")
     shops = doc["shops"]
