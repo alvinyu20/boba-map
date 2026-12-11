@@ -1,0 +1,22 @@
+{
+  "about": "Two kinds of entries. 'world' = something changed at a real shop (opened, closed, moved, new drink). 'data' = something changed in our dataset (shops added, tags rescanned).",
+  "entries": [
+    {
+      "date": "2026-12-11", "kind": "data", "type": "added",
+      "shop_ids": ["sea-0001", "sea-0002", "sea-0003", "sea-0004", "sea-0005", "est-0001", "est-0002", "sth-0001", "sth-0002"],
+      "summary": "Pilot batch: 9 shops across Seattle, the Eastside and the Southside tagged from menus and press, with evidence links."
+    },
+    {
+      "date": "2026-01", "date_precision": "month", "kind": "world", "type": "opened",
+      "shop_ids": ["est-0002"],
+      "summary": "UG Tea opened at 308 105th Ave NE, Bellevue (soft opening late Dec 2025, grand opening early Jan 2026), in CHICHA San Chen's former downtown space.",
+      "source_url": "https://www.mapquest.com/us/washington/ug-tea-797467172"
+    },
+    {
+      "date": "2025", "date_precision": "year", "kind": "world", "type": "moved",
+      "shop_ids": ["est-0001"],
+      "summary": "CHICHA San Chen moved from 308 105th Ave NE to Bellevue Square (first floor, outside Macy's). The move was announced Feb 2025; exact move date unconfirmed.",
+      "source_url": "https://downtownbellevue.com/2025/02/04/bubble-tea-shop-chicha-san-chen-open-bellevue-square/"
+    }
+  ]
+}

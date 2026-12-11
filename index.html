@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Boba Map · Greater Seattle</title>
+  <meta name="description" content="Map of boba and bubble tea shops in Seattle, the Eastside and the Southside, searchable by drink, topping, tea and tea quality.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧋</text></svg>">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Boba<span>Map</span></a>
+    <nav class="nav">
+      <a href="./" class="active">Map</a>
+      <a href="whats-new.html">What's new</a>
+      <a href="health.html">Data health</a>
+    </nav>
+  </header>
+  <main class="layout">
+    <aside class="side">
+      <div class="controls">
+        <input id="q" class="search" type="search" placeholder="Search shops, drinks, teas… e.g. oolong, grass jelly" autocomplete="off">
+        <div class="row" id="quick"></div>
+        <details class="filters" id="filters">
+          <summary>More filters ▾</summary>
+          <div id="filterGroups"></div>
+        </details>
+      </div>
+      <div class="list" id="list"><div class="empty">Loading shops…</div></div>
+      <footer class="attr">
+        Map © <a href="https://openfreemap.org">OpenFreeMap</a>, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
+        Tags come from shop menus and press, with a source link on each one. Tap a shop to see them.
+        <a href="https://github.com/alvinyu20/boba-map">Source</a>
+      </footer>
+    </aside>
+    <div id="map"><div class="map-note" id="mapNote" hidden></div></div>
+  </main>
+  <script src="vendor/maplibre-gl.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

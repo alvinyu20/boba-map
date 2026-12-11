@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's new · Boba Map</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧋</text></svg>">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Boba<span>Map</span></a>
+    <nav class="nav">
+      <a href="./">Map</a>
+      <a href="whats-new.html" class="active">What's new</a>
+      <a href="health.html">Data health</a>
+    </nav>
+  </header>
+  <main class="page">
+    <h1>What's new</h1>
+    <p class="lede">Openings, closures, moves and new drinks we've spotted. Comes from monthly menu rescans plus anything logged by hand.</p>
+    <div class="row" id="kinds">
+      <button class="toggle" data-kind="all" aria-pressed="true">Everything</button>
+      <button class="toggle" data-kind="world" aria-pressed="false">Shop changes</button>
+      <button class="toggle" data-kind="data" aria-pressed="false">Dataset updates</button>
+    </div>
+    <div class="feed" id="feed" style="margin-top:12px"><div class="empty">Loading…</div></div>
+  </main>
+  <script type="module">
+    import { loadAll, esc, host } from "./assets/data.js";
+    const ICON = { opened: "🎉", closed: "🚪", moved: "🚚", "new-drink": "🧋", added: "➕", rescan: "🔄", removed: "➖" };
+    const D = await loadAll();
+    const byId = Object.fromEntries(D.shops.map((s) => [s.id, s]));
+    let kind = "all";
+    const render = () => {
+      const items = D.changelog.filter((e) => kind === "all" || e.kind === kind).sort((a, b) => (b.date > a.date ? 1 : -1));
+      document.getElementById("feed").innerHTML = items.length ? items.map((e) => `
+        <div class="entry">
+          <div class="when">${esc(e.date)}${e.date_precision ? ` (approx.)` : ""}<span class="kind ${e.kind}">${e.kind === "world" ? "shop change" : "dataset"}</span></div>
+          <div style="margin-top:4px">${ICON[e.type] || "•"} ${esc(e.summary)}</div>
+          <div class="note">${(e.shop_ids || []).map((id) => byId[id] ? `<a href="./#shop=${id}">${esc(byId[id].name)}</a>` : esc(id)).join(" · ")}
+          ${e.source_url ? ` · source: <a href="${esc(e.source_url)}" target="_blank" rel="noopener">${esc(host(e.source_url))}</a>` : ""}</div>
+        </div>`).join("") : `<div class="empty">Nothing here yet.</div>`;
+    };
+    document.getElementById("kinds").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      kind = b.dataset.kind;
+      document.querySelectorAll("#kinds button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>

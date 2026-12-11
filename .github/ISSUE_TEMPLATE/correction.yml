@@ -1,0 +1,22 @@
+name: Suggest a fix
+description: Wrong tag, closed shop, missing shop, wrong hours, etc.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: shop_id
+    attributes:
+      label: Shop ID
+      description: Leave blank for a shop that isn't on the map yet.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong?
+      options: ["Shop closed / moved", "Missing shop", "Wrong or missing tag", "Wrong hours", "Wrong location", "Other"]
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Include a link (menu, shop website, photo) if you have one.
+    validations:
+      required: true

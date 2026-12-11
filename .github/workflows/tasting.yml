@@ -1,0 +1,51 @@
+name: Log a tasting
+on:
+  issues:
+    types: [opened, edited]
+
+jobs:
+  add:
+    # Only the repo owner's tasting issues are logged.
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      (contains(github.event.issue.labels.*.name, 'tasting') || startsWith(github.event.issue.title, 'Tasting:'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Add tasting
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+        run: python scripts/add_tasting.py
+      - run: python scripts/validate.py
+      - name: Commit
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "boba-map-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/tastings.json
+            git commit -m "data: tasting from #${ISSUE_NUMBER} [bot]"
+            git push
+          fi
+      - name: Close issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Logged ✅. The map updates in a couple of minutes. Edit this issue to fix the entry."
+
+  deploy:
+    needs: add
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/_deploy-pages.yml

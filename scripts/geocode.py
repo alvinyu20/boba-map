@@ -1,0 +1,67 @@
+"""Fill in missing lat/lng using OpenStreetMap Nominatim (1 request/second, per its usage policy).
+
+Only accepts results that land inside one of our region boxes. Anything that fails is left
+null and shows up on the Data health page for manual fixing.
+"""
+import datetime
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+
+from common import load, save, region_for, USER_AGENT
+
+
+def nominatim(q):
+    url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+        {"q": q, "format": "jsonv2", "limit": 1, "countrycodes": "us"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        res = json.load(r)
+    time.sleep(1.1)
+    return res[0] if res else None
+
+
+def candidates(s):
+    addr = s["address"]
+    no_unit = re.sub(r"\s*(#\s*\w+|Suite\s+\w+|Ste\.?\s+\w+),?", "", addr, flags=re.I)
+    city = addr.split(",")[-2].strip() if addr.count(",") >= 2 else ""
+    base = re.sub(r"\s*\(.*?\)", "", s["name"])
+    qs = [addr, no_unit, f"{base}, {city}, WA"]
+    return list(dict.fromkeys(q for q in qs if q))
+
+
+def main():
+    doc = load("shops.json")
+    today = datetime.date.today().isoformat()
+    changed = 0
+    for s in doc["shops"]:
+        if s.get("lat") is not None:
+            continue
+        for q in candidates(s):
+            try:
+                hit = nominatim(q)
+            except Exception as e:  # network hiccup: try the next query
+                print(f"{s['id']}: error for {q!r}: {e}")
+                continue
+            if not hit:
+                continue
+            lat, lng = float(hit["lat"]), float(hit["lon"])
+            if region_for(lat, lng) is None:
+                print(f"{s['id']}: rejected {q!r} -> outside regions ({lat},{lng})")
+                continue
+            s["lat"], s["lng"] = round(lat, 6), round(lng, 6)
+            s["geocode"] = {"source": "nominatim", "query": q, "match": hit.get("display_name"), "checked": today}
+            print(f"{s['id']}: {q!r} -> {lat},{lng}")
+            changed += 1
+            break
+        else:
+            print(f"{s['id']}: no match, needs manual coordinates")
+    if changed:
+        save("shops.json", doc)
+    print(f"geocoded {changed}")
+
+
+if __name__ == "__main__":
+    main()

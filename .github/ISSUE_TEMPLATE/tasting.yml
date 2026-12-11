@@ -1,0 +1,76 @@
+name: Log a tasting
+description: Taste-test a shop. Best test is the plain jasmine or oolong, no milk, low sugar.
+title: "Tasting: "
+labels: [tasting]
+body:
+  - type: input
+    id: shop_id
+    attributes:
+      label: Shop ID
+      description: Filled in automatically when you tap "Log a tasting" on the map.
+      placeholder: sea-0001
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      placeholder: "2026-12-11"
+  - type: input
+    id: drink
+    attributes:
+      label: Drink
+      placeholder: Jasmine green tea, no milk
+    validations:
+      required: true
+  - type: dropdown
+    id: sugar_ordered
+    attributes:
+      label: Sugar level ordered (%)
+      options: ["0", "25", "30", "50", "70", "75", "100"]
+  - type: dropdown
+    id: sweetness_perceived
+    attributes:
+      label: How sweet it actually tasted (%)
+      description: Your gut feel on the same 0–100% scale. This is what calibrates "runs sweet / runs light".
+      options: ["0", "10", "25", "30", "40", "50", "60", "70", "75", "80", "90", "100", "120"]
+  - type: dropdown
+    id: ice
+    attributes:
+      label: Ice
+      options: ["Regular", "Less", "Light", "No ice", "Hot"]
+  - type: dropdown
+    id: aroma
+    attributes:
+      label: Tea aroma (1-5)
+      options: ["1", "2", "3", "4", "5"]
+  - type: dropdown
+    id: tea_flavor
+    attributes:
+      label: Tea flavor strength (1-5)
+      description: 4 or 5 marks the shop as Taste-verified.
+      options: ["1", "2", "3", "4", "5"]
+  - type: dropdown
+    id: balance
+    attributes:
+      label: Balance / astringency (1-5)
+      options: ["1", "2", "3", "4", "5"]
+  - type: dropdown
+    id: clean_finish
+    attributes:
+      label: Clean finish, no powdery aftertaste (1-5)
+      options: ["1", "2", "3", "4", "5"]
+  - type: dropdown
+    id: qq
+    attributes:
+      label: Pearl texture / QQ (1-5)
+      options: ["1", "2", "3", "4", "5", "No pearls"]
+  - type: dropdown
+    id: brew_verdict
+    attributes:
+      label: Brewed or powder?
+      options: ["Clearly brewed", "Can't tell", "Tastes powdered"]
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

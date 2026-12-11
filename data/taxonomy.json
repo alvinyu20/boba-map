@@ -1,0 +1,114 @@
+{
+  "version": "0.2",
+  "updated": "2026-12-11",
+  "levels": {
+    "offers": "On the menu",
+    "specialty": "Known for it (signature section, in the name, large share of menu, or repeatedly called out by press)"
+  },
+  "groups": [
+    {
+      "id": "drink", "label": "Drink styles",
+      "tags": [
+        {"id": "milk-tea", "label": "Classic milk tea", "keywords": ["milk tea", "pearl milk tea", "奶茶", "珍奶"]},
+        {"id": "fresh-milk-tea", "label": "Fresh milk / tea latte", "keywords": ["fresh milk", "tea latte", "鮮奶茶", "拿鐵"]},
+        {"id": "brown-sugar", "label": "Brown sugar", "keywords": ["brown sugar", "tiger", "dirty boba", "黑糖"]},
+        {"id": "fruit-tea", "label": "Fruit tea", "keywords": ["passion fruit", "mango", "lychee", "grapefruit", "peach", "水果茶"]},
+        {"id": "pure-tea", "label": "Straight brewed tea", "keywords": ["brewed tea", "pure tea", "original tea", "原味茶"]},
+        {"id": "cheese-foam", "label": "Cheese foam / milk cap", "keywords": ["cheese foam", "cream cap", "sea salt cream", "mousse", "奶蓋"]},
+        {"id": "slush", "label": "Slush / smoothie", "keywords": ["slush", "smoothie", "blended", "frostie", "frappé", "snow", "冰沙"]},
+        {"id": "yogurt", "label": "Yogurt / Yakult", "keywords": ["yogurt", "Yakult", "養樂多", "優格"]},
+        {"id": "matcha", "label": "Matcha", "keywords": ["matcha", "抹茶"]},
+        {"id": "hojicha", "label": "Hojicha", "keywords": ["hojicha", "roasted green tea", "焙茶"]},
+        {"id": "taro", "label": "Taro", "keywords": ["taro", "芋頭"]},
+        {"id": "ube", "label": "Ube", "keywords": ["ube", "purple yam"]},
+        {"id": "thai-tea", "label": "Thai tea", "keywords": ["Thai tea", "cha yen"]},
+        {"id": "hk-milk-tea", "label": "Hong Kong–style milk tea", "keywords": ["HK milk tea", "Hong Kong milk tea", "港式奶茶"]},
+        {"id": "lemon-tea", "label": "Lemon / citrus tea", "keywords": ["lemon tea", "hand-pounded lemon", "kumquat", "檸檬"]},
+        {"id": "winter-melon", "label": "Winter melon", "keywords": ["winter melon", "wintermelon", "冬瓜"]},
+        {"id": "okinawa-hokkaido", "label": "Okinawa / Hokkaido", "keywords": ["Okinawa", "Hokkaido", "kokuto"]},
+        {"id": "creme-brulee", "label": "Crème brûlée", "keywords": ["brulee", "brûlée", "烤布蕾"]},
+        {"id": "coffee", "label": "Coffee drinks", "keywords": ["coffee", "espresso", "Vietnamese coffee", "cà phê"]},
+        {"id": "hot-drinks", "label": "Hot drinks", "keywords": ["hot", "warm", "熱"]}
+      ]
+    },
+    {
+      "id": "topping", "label": "Toppings",
+      "tags": [
+        {"id": "tapioca", "label": "Tapioca pearls", "keywords": ["boba", "pearls", "tapioca", "珍珠"]},
+        {"id": "mini-pearls", "label": "Mini pearls", "keywords": ["mini boba", "small pearls", "粉圓"]},
+        {"id": "crystal-boba", "label": "Crystal boba", "keywords": ["crystal", "white pearl", "agar", "寒天"]},
+        {"id": "popping-boba", "label": "Popping boba", "keywords": ["popping", "bursting"]},
+        {"id": "grass-jelly", "label": "Grass jelly", "keywords": ["grass jelly", "herbal jelly", "仙草"]},
+        {"id": "pudding", "label": "Pudding", "keywords": ["pudding", "custard", "布丁"]},
+        {"id": "aiyu", "label": "Aiyu jelly", "keywords": ["aiyu", "愛玉"]},
+        {"id": "red-bean", "label": "Red bean", "keywords": ["red bean", "azuki", "紅豆"]},
+        {"id": "taro-balls-mochi", "label": "Taro balls / mochi", "keywords": ["taro balls", "mochi", "芋圓", "麻糬"]},
+        {"id": "coconut-jelly", "label": "Coconut jelly", "keywords": ["coconut jelly", "nata de coco", "椰果"]},
+        {"id": "fruit-jelly", "label": "Fruit / tea jellies", "keywords": ["lychee jelly", "mango jelly", "rainbow jelly", "tea jelly"]},
+        {"id": "aloe", "label": "Aloe vera", "keywords": ["aloe"]},
+        {"id": "sago", "label": "Sago", "keywords": ["sago", "西米"]},
+        {"id": "cookie-crumble", "label": "Cookie crumble", "keywords": ["Oreo", "cookie crumble"]}
+      ]
+    },
+    {
+      "id": "tea", "label": "Tea bases",
+      "tags": [
+        {"id": "black", "label": "Black tea", "keywords": ["black", "Assam", "Ceylon", "紅茶"]},
+        {"id": "jasmine-green", "label": "Jasmine / green", "keywords": ["jasmine", "green", "茉莉", "綠茶"]},
+        {"id": "oolong", "label": "Oolong", "keywords": ["oolong", "four seasons", "tieguanyin", "high mountain", "烏龍", "四季春", "鐵觀音"]},
+        {"id": "roasted", "label": "Roasted / dark tea", "keywords": ["roasted oolong", "焙", "熟成"]},
+        {"id": "earl-grey", "label": "Earl Grey", "keywords": ["Earl Grey", "bergamot", "伯爵"]},
+        {"id": "buckwheat-barley", "label": "Buckwheat / barley", "keywords": ["buckwheat", "barley", "genmaicha", "蕎麥", "麥茶"]},
+        {"id": "herbal", "label": "Herbal / floral", "keywords": ["rooibos", "butterfly pea", "chrysanthemum", "hibiscus", "osmanthus", "rose"]}
+      ]
+    },
+    {
+      "id": "option", "label": "Options & dietary",
+      "tags": [
+        {"id": "adjustable-sugar", "label": "Adjustable sweetness", "keywords": ["sugar level", "sweetness", "甜度"]},
+        {"id": "adjustable-ice", "label": "Adjustable ice", "keywords": ["ice level", "less ice", "冰塊"]},
+        {"id": "non-dairy", "label": "Non-dairy milk", "keywords": ["oat", "almond", "soy", "coconut milk", "dairy free"]},
+        {"id": "lactose-free", "label": "Lactose-free", "keywords": ["lactose-free", "lactose free"]},
+        {"id": "alt-sweetener", "label": "Sugar-free / alt sweetener", "keywords": ["stevia", "monk fruit", "sugar-free"]},
+        {"id": "caffeine-free", "label": "Caffeine-free drinks", "keywords": ["caffeine-free", "decaf", "herbal", "kids menu"]}
+      ]
+    },
+    {
+      "id": "shop", "label": "Shop style",
+      "tags": [
+        {"id": "chain-taiwan", "label": "Taiwanese chain", "keywords": []},
+        {"id": "chain-china", "label": "Mainland China chain", "keywords": []},
+        {"id": "chain-other", "label": "Other chain", "keywords": []},
+        {"id": "independent", "label": "Independent / local", "keywords": []},
+        {"id": "tea-house", "label": "Tea-focused shop", "keywords": ["loose leaf", "tea house"]},
+        {"id": "food", "label": "Serves food", "keywords": ["popcorn chicken", "banh mi", "snacks"]},
+        {"id": "dessert", "label": "Desserts", "keywords": ["waffle", "shaved ice", "bingsu", "mochi donut", "ice cream", "cake"]},
+        {"id": "build-your-own", "label": "Build-your-own", "keywords": ["self-serve"]},
+        {"id": "boba-side", "label": "Boba isn't the main business", "keywords": []},
+        {"id": "study-friendly", "label": "Study-friendly seating", "keywords": [], "manual_only": true},
+        {"id": "late-night", "label": "Open late", "keywords": []}
+      ]
+    },
+    {
+      "id": "quality", "label": "Tea & ingredient quality",
+      "positive_only": true,
+      "tags": [
+        {"id": "brewed-tea", "label": "Tea brewed fresh", "keywords": ["freshly brewed", "brewed to order", "brewed in-house", "no powder"]},
+        {"id": "loose-leaf", "label": "Loose / whole-leaf tea", "keywords": ["loose leaf", "whole leaf", "tea leaves"]},
+        {"id": "named-tea", "label": "Named origin or cultivar", "keywords": ["Alishan", "Dong Ding", "Jin Xuan", "Four Seasons", "Da Hong Pao", "high mountain", "阿里山", "凍頂", "金萱"]},
+        {"id": "real-fruit", "label": "Real fruit", "keywords": ["fresh fruit", "real fruit", "fruit pulp", "freshly cut"]},
+        {"id": "fresh-milk", "label": "Real milk (not creamer)", "keywords": ["fresh milk", "whole milk", "organic milk", "鮮奶"]},
+        {"id": "real-taro-ube", "label": "Real taro / ube", "keywords": ["taro paste", "fresh taro", "ube puree", "ube jam", "芋泥"]},
+        {"id": "house-made", "label": "House-made syrups / toppings", "keywords": ["house-made", "house made", "homemade", "in-house"]},
+        {"id": "handmade-boba", "label": "Boba made in-house", "keywords": ["handmade boba", "house-made boba"]},
+        {"id": "taste-verified", "label": "Taste-verified", "keywords": [], "manual_only": true}
+      ]
+    }
+  ],
+  "quality_ratings": [
+    {"id": "taste-verified", "label": "Taste-verified", "rule": "At least one logged tasting with tea flavor ≥ 4/5"},
+    {"id": "strong", "label": "Strong signals", "rule": "2+ quality tags with confidence ≥ 0.7"},
+    {"id": "some", "label": "Some signals", "rule": "1 quality tag with confidence ≥ 0.7"},
+    {"id": "unknown", "label": "Unknown", "rule": "No evidence either way (not the same as powdered)"}
+  ]
+}

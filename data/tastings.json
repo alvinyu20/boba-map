@@ -1,0 +1,9 @@
+{
+  "about": "Taste tests logged by Alvin. Added via the 'Log a tasting' GitHub issue form; a GitHub Action appends entries here.",
+  "scale": {
+    "scores": "1-5 for aroma, tea_flavor, balance, clean_finish (5 = no fake/powdery aftertaste)",
+    "sweetness_perceived_pct": "What the drink actually tasted like on a 0-100% sugar scale, compared with sugar_ordered_pct",
+    "qq": "1-5 pearl texture (chewy, springy, cooked through)"
+  },
+  "entries": []
+}

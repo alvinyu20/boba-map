@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data health · Boba Map</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧋</text></svg>">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Boba<span>Map</span></a>
+    <nav class="nav">
+      <a href="./">Map</a>
+      <a href="whats-new.html">What's new</a>
+      <a href="health.html" class="active">Data health</a>
+    </nav>
+  </header>
+  <main class="page">
+    <h1>Data health</h1>
+    <p class="lede" id="lede">How complete and how fresh the data is, plus what's waiting for review.</p>
+    <div class="stats" id="stats"></div>
+    <div id="sections"></div>
+  </main>
+  <script type="module">
+    import { loadAll, needsReview, isStale, daysSince, esc, host, RATING_LABELS, REGION_LABELS, STALE_DAYS } from "./assets/data.js";
+    const D = await loadAll();
+    const S = D.shops, n = S.length;
+    const pct = (k) => (n ? Math.round((k / n) * 100) : 0);
+    const stat = (v, l, p) => `<div class="stat"><div class="v">${v}</div><div class="l">${l}</div>${p != null ? `<div class="bar"><i style="width:${p}%"></i></div>` : ""}</div>`;
+    const geocoded = S.filter((s) => s.lat != null).length;
+    const scanned = S.filter((s) => s.last_menu_scan).length;
+    const fresh = S.filter((s) => !isStale(s)).length;
+    const hours = S.filter((s) => s.hours).length;
+    const sig = S.filter((s) => s.signature_drink).length;
+    const tasted = S.filter((s) => s.tastings.length).length;
+    const queue = S.flatMap((s) => s.tags.filter(needsReview).map((t) => ({ s, t })));
+    const byRegion = Object.entries(REGION_LABELS).map(([r, l]) => [l, S.filter((s) => s.region === r).length]).filter(([, c]) => c);
+    document.getElementById("lede").textContent = `${n} shops · data updated ${D.updated}. Shops count as stale when the menu hasn't been checked in ${STALE_DAYS}+ days.`;
+    document.getElementById("stats").innerHTML = [
+      stat(n, byRegion.map(([l, c]) => `${l} ${c}`).join(" · ")),
+      stat(`${pct(geocoded)}%`, `On the map (${geocoded}/${n})`, pct(geocoded)),
+      stat(`${pct(scanned)}%`, `Menu scanned (${scanned}/${n})`, pct(scanned)),
+      stat(`${pct(fresh)}%`, `Fresh, under ${STALE_DAYS} days (${fresh}/${n})`, pct(fresh)),
+      stat(`${pct(hours)}%`, `Hours known (${hours}/${n})`, pct(hours)),
+      stat(`${pct(sig)}%`, `Signature drink (${sig}/${n})`, pct(sig)),
+      stat(tasted, `Shops taste-tested`),
+      stat(queue.length, `Tags awaiting review`),
+    ].join("");
+    const ratingRows = Object.entries(RATING_LABELS).map(([id, l]) => `<tr><td>${l}</td><td>${S.filter((s) => s.rating === id).length}</td></tr>`).join("");
+    const list = (rows, empty) => rows.length ? `<table>${rows.join("")}</table>` : `<div class="note">${empty}</div>`;
+    const link = (s) => `<a href="./#shop=${s.id}">${esc(s.name)}</a>`;
+    document.getElementById("sections").innerHTML = `
+      <div class="section"><h2>Tea quality ratings</h2><table>${ratingRows}</table>
+        <div class="note">"Unknown" means we haven't found evidence either way. It doesn't mean the shop uses powder.</div></div>
+      <div class="section"><h2>Review queue (${queue.length})</h2>
+        <div class="note">Shown here: specialty tags, quality tags, and anything under 70% confidence.</div>
+        ${list(queue.map(({ s, t }) => `<tr><td>${link(s)}</td><td>${esc(t.meta?.label || t.tag)}${t.level === "specialty" ? " ★" : ""}</td><td>${esc(t.evidence)} <a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(host(t.source_url))}</a></td><td>${Math.round(t.confidence * 100)}%</td></tr>`), "Nothing to review.")}</div>
+      <div class="section"><h2>Missing coordinates</h2>${list(S.filter((s) => s.lat == null).map((s) => `<tr><td>${link(s)}</td><td>${esc(s.address)}</td></tr>`), "All shops are on the map.")}</div>
+      <div class="section"><h2>Stale or never scanned</h2>${list(S.filter(isStale).map((s) => `<tr><td>${link(s)}</td><td>${s.last_menu_scan ? `${daysSince(s.last_menu_scan)} days ago` : "never scanned"}</td></tr>`), "Everything is fresh.")}</div>
+      <div class="section"><h2>Missing hours</h2>${list(S.filter((s) => !s.hours).map((s) => `<tr><td>${link(s)}</td></tr>`), "All shops have hours.")}</div>
+      <div class="section"><h2>Missing signature drink</h2>${list(S.filter((s) => !s.signature_drink).map((s) => `<tr><td>${link(s)}</td></tr>`), "All shops have one.")}</div>
+    `;
+  </script>
+</body>
+</html>
