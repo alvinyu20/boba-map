@@ -36,6 +36,7 @@ jobs:
     needs: data
     permissions:
       contents: read
+      actions: read
       pages: write
       id-token: write
     uses: ./.github/workflows/_deploy-pages.yml

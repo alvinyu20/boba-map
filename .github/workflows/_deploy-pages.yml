@@ -4,6 +4,7 @@ on:
 
 permissions:
   contents: read
+  actions: read     # deploy-pages needs this to find the uploaded artifact
   pages: write
   id-token: write
 
@@ -22,8 +23,8 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: .
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
