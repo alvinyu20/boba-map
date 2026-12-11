@@ -81,6 +81,19 @@
       "amenity": "cafe"
     },
     {
+      "osm_id": "node/5327686999",
+      "name": "Chicha San Chen",
+      "brand": "Chicha San Chen",
+      "region": "eastside",
+      "lat": 47.612944,
+      "lng": -122.199798,
+      "address": "308 105th Avenue Northeast, Bellevue",
+      "website": "https://www.chichasanchen.com/en/",
+      "opening_hours": "Su-Th 12:00-20:30; Fr,Sa 12:00-21:30",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
       "osm_id": "node/471973084",
       "name": "Coco",
       "brand": "CoCo",
@@ -102,7 +115,7 @@
       "lng": -122.146592,
       "address": "14515 Northeast 20th Street, Bellevue",
       "website": "https://cocotreechefwa.com",
-      "opening_hours": "Su-Th 11:00–20:00; Fr-Sa 10:00–20:00",
+      "opening_hours": "Su-Th 11:00-20:00; Fr-Sa 10:00-20:00",
       "cuisine": "chinese",
       "amenity": "fast_food"
     },
@@ -141,7 +154,7 @@
       "lng": -122.186982,
       "address": "12561 116th Avenue Northeast, Kirkland",
       "website": "https://diytealab.com",
-      "opening_hours": "Mo-Su 11:00-20:00",
+      "opening_hours": "Su-Th 11:00-20:00; Fr,Sa 11:00-20:30",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -156,19 +169,6 @@
       "website": "https://it14321.wixsite.com/don-t-yell-at-me",
       "opening_hours": "12:00-22:00",
       "cuisine": "bubble_tea;dessert;taiwanese",
-      "amenity": "cafe"
-    },
-    {
-      "osm_id": "way/470483924",
-      "name": "Don’t Yell At Me",
-      "brand": null,
-      "region": "eastside",
-      "lat": 47.615378,
-      "lng": -122.198646,
-      "address": "550 106th Avenue Northeast, Bellevue",
-      "website": null,
-      "opening_hours": null,
-      "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
     {
@@ -280,7 +280,7 @@
       "name": "Hello Bánh Mì",
       "brand": null,
       "region": "eastside",
-      "lat": 47.730061,
+      "lat": 47.730071,
       "lng": -122.174599,
       "address": "14304 124th Avenue Northeast, Kirkland",
       "website": null,
@@ -297,7 +297,7 @@
       "lng": -122.193255,
       "address": "11020 Northeast 6th Street, Bellevue",
       "website": "https://www.heytea.com",
-      "opening_hours": null,
+      "opening_hours": "11:00-21:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -312,6 +312,19 @@
       "website": null,
       "opening_hours": null,
       "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
+      "osm_id": "node/14389525801",
+      "name": "Labean",
+      "brand": null,
+      "region": "eastside",
+      "lat": 47.576687,
+      "lng": -122.170333,
+      "address": "12668 Southeast 38th Street, Bellevue",
+      "website": "https://labeann.com",
+      "opening_hours": "Mo-Fr 06:30-21:00; Sa-Su 08:00-21:00",
+      "cuisine": "vietnamese;bubble_tea",
       "amenity": "cafe"
     },
     {
@@ -375,21 +388,8 @@
       "lng": -122.201839,
       "address": "103 Bellevue Way Northeast, Bellevue",
       "website": "https://usa.mollytea.com",
-      "opening_hours": "M0-Su 11:00-22:00",
+      "opening_hours": "Mo-Su 11:00-22:00",
       "cuisine": "bubble_tea",
-      "amenity": "cafe"
-    },
-    {
-      "osm_id": "node/12249411501",
-      "name": "Neighborhood Cafe",
-      "brand": null,
-      "region": "eastside",
-      "lat": 47.672621,
-      "lng": -122.116539,
-      "address": "7706 168th Avenue Northeast, Redmond",
-      "website": "https://neighborhoodsea.com",
-      "opening_hours": "Mo-Su 07:00-17:00",
-      "cuisine": "brunch;coffee_shop;filipino;boba;bubble_tea",
       "amenity": "cafe"
     },
     {
@@ -575,6 +575,19 @@
       "amenity": "cafe"
     },
     {
+      "osm_id": "node/4840570427",
+      "name": "Boba Buddies",
+      "brand": null,
+      "region": "seattle",
+      "lat": 47.691958,
+      "lng": -122.355531,
+      "address": "8551 Greenwood Avenue North",
+      "website": "https://www.bobabuddiespnw.com",
+      "opening_hours": "Mo-Su 11:00-21:00",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
       "osm_id": "node/12270019920",
       "name": "Boba House",
       "brand": null,
@@ -595,8 +608,8 @@
       "lat": 47.662833,
       "lng": -122.313281,
       "address": "4553 University Way Northeast, Seattle",
-      "website": "http://bobalustteahouse.com/",
-      "opening_hours": "Su-Th 13:00-22:00; Fr,Sa 13:00-23:00",
+      "website": "https://bobalustteahouse.com/",
+      "opening_hours": "Mo-Th,Su 13:00-22:00; Fr,Sa 13:00-23:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -611,7 +624,7 @@
       "website": "https://www.boberteaseattle.com",
       "opening_hours": "Mo off",
       "cuisine": "bubble_tea;donut",
-      "amenity": "cafe"
+      "amenity": null
     },
     {
       "osm_id": "node/12152819101",
@@ -640,6 +653,19 @@
       "amenity": "cafe"
     },
     {
+      "osm_id": "node/12396686599",
+      "name": "CoCo Fresh Tea & Juice",
+      "brand": "CoCo",
+      "region": "seattle",
+      "lat": 47.6632,
+      "lng": -122.313796,
+      "address": "4700 Brooklyn Avenue Northeast, Seattle",
+      "website": null,
+      "opening_hours": null,
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
       "osm_id": "node/2054069553",
       "name": "Cocoa Banana",
       "brand": null,
@@ -647,10 +673,23 @@
       "lat": 47.602584,
       "lng": -122.333922,
       "address": "103 Cherry Street, Seattle",
-      "website": null,
-      "opening_hours": null,
+      "website": "https://www.cocoabanana.com/",
+      "opening_hours": "Nov-Apr Mo-Fr 08:00-15:00, Sa-Su 10:00-15:00; May-Oct Mo-Fr 08:00-16:00, Sa-Su 10:00-16:00",
       "cuisine": "juice",
       "amenity": "fast_food"
+    },
+    {
+      "osm_id": "node/13923773302",
+      "name": "Cocoa Legato",
+      "brand": null,
+      "region": "seattle",
+      "lat": 47.690488,
+      "lng": -122.354876,
+      "address": "8420 Greenwood Avenue North, Seattle",
+      "website": "https://www.cocoalegatochocolate.com",
+      "opening_hours": "Tu-Sa 08:00-18:00; Su 09:00-18:00",
+      "cuisine": "american;coffee_shop",
+      "amenity": "cafe"
     },
     {
       "osm_id": "node/11637192225",
@@ -661,7 +700,7 @@
       "lng": -122.325587,
       "address": "1823 Eastlake Avenue East, Seattle",
       "website": "https://www.comaybistro.com/",
-      "opening_hours": null,
+      "opening_hours": "Mo-Fr 11:00-17:00; Sa-Su 12:00-17:00",
       "cuisine": "bubble_tea;sandwich;vietnamese",
       "amenity": "cafe"
     },
@@ -673,8 +712,8 @@
       "lat": 47.663841,
       "lng": -122.313325,
       "address": "4725 University Way Northeast, Seattle",
-      "website": null,
-      "opening_hours": "Mo-Su 11:00-22:00",
+      "website": "https://www.clover.com/online-ordering/ding-tea-seattle-seattle-2",
+      "opening_hours": "Tu-Th 13:00-21:30; Fr 12:30-21:30; Sa,Su 12:00-21:30",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -685,7 +724,7 @@
       "region": "seattle",
       "lat": 47.668512,
       "lng": -122.385632,
-      "address": null,
+      "address": "2215 Northwest Market Street, Seattle",
       "website": "https://diytealab.com",
       "opening_hours": "Mo-Su 11:00-20:00",
       "cuisine": "bubble_tea",
@@ -713,7 +752,7 @@
       "lng": -122.342014,
       "address": "4228 Stone Way North, Seattle",
       "website": "https://www.fridaytea.com/",
-      "opening_hours": "Mo-Su 10:00-18:00",
+      "opening_hours": "Mo-Su 09:30-19:00",
       "cuisine": null,
       "amenity": "tea"
     },
@@ -732,15 +771,15 @@
     },
     {
       "osm_id": "node/9548198701",
-      "name": "Gong cha",
-      "brand": null,
+      "name": "Gong Cha",
+      "brand": "Gong Cha",
       "region": "seattle",
       "lat": 47.61424,
       "lng": -122.317069,
       "address": "1124 East Pike Street, Seattle",
-      "website": null,
-      "opening_hours": null,
-      "cuisine": "tea",
+      "website": "https://www.gong-cha.com/",
+      "opening_hours": "Mo-Th 11:00-24:00; Fr,Sa 12:00-02:00; Su 12:00-24:00",
+      "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
     {
@@ -777,7 +816,7 @@
       "lat": 47.662413,
       "lng": -122.298804,
       "address": "2630 Northeast Village Lane, Seattle",
-      "website": null,
+      "website": "https://www.happylemonusa.com/",
       "opening_hours": "Mo-Sa 11:00-21:30; Su 11:00-19:30",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
@@ -789,8 +828,8 @@
       "region": "seattle",
       "lat": 47.617458,
       "lng": -122.340341,
-      "address": "2245 Happy Lemon",
-      "website": null,
+      "address": "2245 8th Ave, Seattle",
+      "website": "https://www.happylemonusa.com",
       "opening_hours": "Mo-Th 11:00-20:00; Fr-Su 11:00-21:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
@@ -829,9 +868,9 @@
       "lat": 47.618137,
       "lng": -122.303863,
       "address": "2207 East Madison Street, Seattle",
-      "website": null,
+      "website": "https://hysonbobateacafe.com/",
       "opening_hours": "09:00-20:30",
-      "cuisine": "korean;vietnamese",
+      "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
     {
@@ -855,8 +894,8 @@
       "lat": 47.661413,
       "lng": -122.316175,
       "address": "1100 Northeast 45th Street, Seattle",
-      "website": null,
-      "opening_hours": null,
+      "website": "https://macutea.com.tw/en",
+      "opening_hours": "Tu-Sa 12:00-20:30; Su 12:00-18:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -894,7 +933,7 @@
       "lat": 47.598474,
       "lng": -122.327443,
       "address": "502 South King Street, Seattle",
-      "website": null,
+      "website": "https://chungchunhotdogwa.com/",
       "opening_hours": "Mo-Fr,Su 11:00-20:00; Sa 11:00-21:00",
       "cuisine": "donut;bubble_tea;hot_dog;korean",
       "amenity": "fast_food"
@@ -933,22 +972,48 @@
       "lat": 47.724907,
       "lng": -122.343776,
       "address": "13200 Aurora Avenue North, Seattle",
-      "website": "https://www.orderraincafe.com/",
+      "website": "https://raincafetogo.com/",
       "opening_hours": "11:00-21:15",
       "cuisine": "japanese;bubble_tea",
       "amenity": "cafe"
     },
     {
+      "osm_id": "node/1159430106",
+      "name": "Seattle Best Tea Co.",
+      "brand": null,
+      "region": "seattle",
+      "lat": 47.661458,
+      "lng": -122.313301,
+      "address": "4505 University Way Northeast, Seattle",
+      "website": "https://www.seattlebesttea.com/",
+      "opening_hours": "Mo-Su 12:00-22:00",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
       "osm_id": "node/2397396609",
       "name": "Sharetea",
-      "brand": null,
+      "brand": "Sharetea",
       "region": "seattle",
       "lat": 47.560109,
       "lng": -122.384607,
       "address": "4740 42nd Avenue Southwest, Seattle",
       "website": null,
       "opening_hours": null,
-      "cuisine": null,
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
+      "osm_id": "node/2434527344",
+      "name": "Sharetea",
+      "brand": "Sharetea",
+      "region": "seattle",
+      "lat": 47.598237,
+      "lng": -122.324883,
+      "address": "651 South King Street, Seattle",
+      "website": null,
+      "opening_hours": null,
+      "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
     {
@@ -959,8 +1024,21 @@
       "lat": 47.615251,
       "lng": -122.328365,
       "address": "1212 Pine Street, Seattle",
-      "website": null,
-      "opening_hours": null,
+      "website": "http://www.socialteaco.com/",
+      "opening_hours": "Mo-Sa 12:00-19:00",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
+      "osm_id": "node/12109460170",
+      "name": "Sunright Tea Studio",
+      "brand": null,
+      "region": "seattle",
+      "lat": 47.6148,
+      "lng": -122.321,
+      "address": "1523 Broadway, Seattle",
+      "website": "https://www.snrtea.com/",
+      "opening_hours": "Mo-Th,Su 12:00-21:00; Fr,Sa 12:00-22:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -972,7 +1050,7 @@
       "lat": 47.672857,
       "lng": -122.354596,
       "address": "6013 Phinney Avenue North, Seattle",
-      "website": null,
+      "website": "https://www.tasteandtelllounge.com/",
       "opening_hours": "Mo off; Tu-Fr 11:00-21:30; Sa 11:00-18:00; Su 11:00-17:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
@@ -1004,6 +1082,32 @@
       "amenity": "cafe"
     },
     {
+      "osm_id": "node/14071591943",
+      "name": "The Alley",
+      "brand": "The Alley",
+      "region": "seattle",
+      "lat": 47.599017,
+      "lng": -122.320038,
+      "address": "913 South Jackson Street, Seattle",
+      "website": null,
+      "opening_hours": "Mo-Th,Su 12:00-19:00; Fr,Sa 12:00-21:00",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
+      "osm_id": "node/14134106901",
+      "name": "The Alley",
+      "brand": null,
+      "region": "seattle",
+      "lat": 47.662127,
+      "lng": -122.314466,
+      "address": "4515 Brooklyn Avenue Northeast",
+      "website": "https://thealleyuw.cloveronline.com/menu/all",
+      "opening_hours": "Mo-Th,Su 11:00-22:00; Fr-Sa 11:00-23:00",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
       "osm_id": "node/11663016262",
       "name": "Tiger Sugar",
       "brand": "Tiger Sugar",
@@ -1011,8 +1115,8 @@
       "lat": 47.608937,
       "lng": -122.338281,
       "address": "1422 2nd Avenue, Seattle",
-      "website": "https://tigersugar.com",
-      "opening_hours": null,
+      "website": "https://www.tigersugarwa.com/",
+      "opening_hours": "Mo-Fr,Su 11:30-20:00; Sa 11:30-20:30",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -1024,21 +1128,21 @@
       "lat": 47.661408,
       "lng": -122.313624,
       "address": "1312 Northeast 45th Street, Seattle",
-      "website": null,
-      "opening_hours": "12:30-20:30",
+      "website": "https://en.tp-tea.com",
+      "opening_hours": "Mo-Su 12:30-20:30",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
     {
       "osm_id": "node/2434527387",
       "name": "TP Tea",
-      "brand": null,
+      "brand": "TP Tea",
       "region": "seattle",
       "lat": 47.598219,
       "lng": -122.323987,
       "address": "679 South King Street, Seattle",
-      "website": null,
-      "opening_hours": "12:00-20:00",
+      "website": "https://en.tp-tea.com/store/?index_m_id=10&city=&town=Seattle%20City#map_location",
+      "opening_hours": "Mo-Su 12:00-20:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -1063,8 +1167,8 @@
       "lat": 47.612843,
       "lng": -122.336233,
       "address": "1629 6th Avenue, Seattle",
-      "website": null,
-      "opening_hours": "Mo-Fr 10:00-19:00, Sa 11:00-20:00, Su 11:00-18:00",
+      "website": "https://vietlicious.site.tryotter.com/",
+      "opening_hours": "Mo-Fr 10:00-20:00; Sa 11:00-20:00; Su 11:00-18:00",
       "cuisine": "vietnamese",
       "amenity": "cafe"
     },
@@ -1076,7 +1180,7 @@
       "lat": 47.599041,
       "lng": -122.324913,
       "address": "651 South Jackson Street, Seattle",
-      "website": null,
+      "website": "https://vtlseattle.com",
       "opening_hours": null,
       "cuisine": null,
       "amenity": "tea"
@@ -1090,7 +1194,7 @@
       "lng": -122.339152,
       "address": "1905 4th Avenue, Seattle",
       "website": "https://www.xingfutangwa.com/",
-      "opening_hours": "Fr-Sa 11:00-23:00; Mo-Th,Su 11:00-22:00",
+      "opening_hours": "Mo-Th,Su 11:00-22:00; Fr,Sa 11:00-23:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -1116,7 +1220,7 @@
       "lng": -122.333122,
       "address": "2110 North 45th Street, Seattle",
       "website": "https://www.youngteaglobal.com/",
-      "opening_hours": null,
+      "opening_hours": "Mo,We-Su 12:00-18:00; Tu off",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -1285,7 +1389,7 @@
       "lng": -122.214787,
       "address": null,
       "website": null,
-      "opening_hours": "11:00-21:00",
+      "opening_hours": "Mo-Th 11:00-20:00; Fr-Su 11:00-21:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -1324,7 +1428,7 @@
       "lng": -122.162085,
       "address": "4250 Northeast 4th Street, Renton",
       "website": "https://happylemonusa.com/",
-      "opening_hours": "11:00-21:00; Fr,Sa 11:00-22:00",
+      "opening_hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },
@@ -1468,6 +1572,19 @@
       "address": "17819 108th Avenue Southeast, Renton",
       "website": null,
       "opening_hours": "11:00-19:30",
+      "cuisine": "bubble_tea",
+      "amenity": "cafe"
+    },
+    {
+      "osm_id": "node/5583694978",
+      "name": "S Level Tea",
+      "brand": null,
+      "region": "southside",
+      "lat": 47.466967,
+      "lng": -122.341161,
+      "address": "546 Southwest 152nd Street, Burien",
+      "website": "https://slevelteaus.com/",
+      "opening_hours": null,
       "cuisine": "bubble_tea",
       "amenity": "cafe"
     },

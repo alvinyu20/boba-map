@@ -384,7 +384,53 @@
         "google_place_id": null
       },
       "status": "open",
-      "hours": null,
+      "hours": {
+        "fri": [
+          [
+            "11:00",
+            "23:59"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "23:59"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "mon": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "source_url": "https://www.openstreetmap.org/node/10778799243",
+        "confidence": 0.7,
+        "checked": "2026-12-11"
+      },
       "signature_drink": {
         "name": "Build-your-own cup with hot honey boba",
         "why": "Self-serve concept; honey boba called out as the signature topping",
@@ -807,12 +853,58 @@
       ],
       "chain": null,
       "ids": {
-        "osm": null,
+        "osm": "node/2327723385",
         "fsq": null,
         "google_place_id": null
       },
       "status": "open",
-      "hours": null,
+      "hours": {
+        "mon": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        "source_url": "https://www.openstreetmap.org/node/2327723385",
+        "confidence": 0.7,
+        "checked": "2026-12-11"
+      },
       "signature_drink": {
         "name": "Moo Bar Special (Assam black milk tea)",
         "why": "The house namesake drink, called a crowd-pleaser by Seattle Met; Brown Sugar Milk Tea is the most-liked item online",
