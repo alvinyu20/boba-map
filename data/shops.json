@@ -943,8 +943,8 @@
       "region": "eastside",
       "neighborhood": "Downtown Bellevue",
       "address": "188 Bellevue Square, Bellevue, WA 98004",
-      "lat": 47.612944,
-      "lng": -122.199798,
+      "lat": null,
+      "lng": null,
       "website": "https://www.visitbellevuewa.com/listing/chicha-san-chen/2474/",
       "menu_urls": [],
       "chain": "CHICHA San Chen",
@@ -1084,13 +1084,7 @@
       ],
       "quality_notes": "Has Michelin recognition per Visit Bellevue. One reviewer found the classic milk tea more milky than tea-forward, so it's worth a taste test.",
       "last_menu_scan": "2026-12-11",
-      "notes": "Moved from 308 105th Ave NE to Bellevue Square. UG Tea now occupies the old space.",
-      "geocode": {
-        "source": "nominatim",
-        "query": "CHICHA San Chen, Bellevue, WA",
-        "match": "Chicha San Chen, 308, 105th Avenue Northeast, Bellevue, King County, Washington, 98004, United States",
-        "checked": "2026-12-11"
-      }
+      "notes": "Moved from 308 105th Ave NE to Bellevue Square. UG Tea now occupies the old space."
     },
     {
       "id": "est-0002",

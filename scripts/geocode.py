@@ -26,10 +26,16 @@ def nominatim(q):
 def candidates(s):
     addr = s["address"]
     no_unit = re.sub(r"\s*(#\s*\w+|Suite\s+\w+|Ste\.?\s+\w+),?", "", addr, flags=re.I)
-    city = addr.split(",")[-2].strip() if addr.count(",") >= 2 else ""
-    base = re.sub(r"\s*\(.*?\)", "", s["name"])
-    qs = [addr, no_unit, f"{base}, {city}, WA"]
-    return list(dict.fromkeys(q for q in qs if q))
+    # Deliberately no search by shop *name*: map POIs go stale when shops move
+    # (OSM still had CHICHA San Chen at its old Bellevue address). Addresses only.
+    place_only = re.sub(r"^\d+[A-Za-z]?\s+", "", no_unit)  # "188 Bellevue Square, …" -> "Bellevue Square, …"
+    qs = [(addr, "address"), (no_unit, "address"), (place_only, "place")]
+    seen, out = set(), []
+    for q, p in qs:
+        if q and q not in seen:
+            seen.add(q)
+            out.append((q, p))
+    return out
 
 
 def main():
@@ -39,7 +45,7 @@ def main():
     for s in doc["shops"]:
         if s.get("lat") is not None:
             continue
-        for q in candidates(s):
+        for q, precision in candidates(s):
             try:
                 hit = nominatim(q)
             except Exception as e:  # network hiccup: try the next query
@@ -52,7 +58,7 @@ def main():
                 print(f"{s['id']}: rejected {q!r} -> outside regions ({lat},{lng})")
                 continue
             s["lat"], s["lng"] = round(lat, 6), round(lng, 6)
-            s["geocode"] = {"source": "nominatim", "query": q, "match": hit.get("display_name"), "checked": today}
+            s["geocode"] = {"source": "nominatim", "query": q, "precision": precision, "match": hit.get("display_name"), "checked": today}
             print(f"{s['id']}: {q!r} -> {lat},{lng}")
             changed += 1
             break
