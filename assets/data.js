@@ -83,7 +83,7 @@ export function daysSince(iso, now = new Date()) {
 export const isStale = (s) => daysSince(s.last_menu_scan) > STALE_DAYS;
 
 export function mapsUrl(s) {
-  const q = encodeURIComponent(`${s.name}, ${s.address}`);
+  const q = encodeURIComponent(s.address ? `${s.name}, ${s.address}` : (s.lat != null ? `${s.lat},${s.lng}` : s.name));
   return `https://www.google.com/maps/search/?api=1&query=${q}` + (s.ids?.google_place_id ? `&query_place_id=${s.ids.google_place_id}` : "");
 }
 

@@ -22,9 +22,14 @@ def main():
         if sid in ids:
             errors.append(f"{sid}: duplicate id")
         ids.add(sid)
-        for f in ("name", "region", "address", "tags", "status"):
+        for f in ("name", "region", "tags", "status"):
             if not s.get(f) and s.get(f) != []:
                 errors.append(f"{sid}: missing {f}")
+        if not s.get("address"):
+            if s.get("lat") is None:
+                errors.append(f"{sid}: needs an address or coordinates")
+            else:
+                warnings.append(f"{sid}: no street address yet (reverse geocode pending)")
         if s.get("region") not in regions:
             errors.append(f"{sid}: unknown region {s.get('region')}")
         if s.get("status") not in STATUSES:

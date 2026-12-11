@@ -4,7 +4,7 @@ import { loadAll, openNow, mapsUrl, tastingIssueUrl, shopIssueUrl, esc, host, RA
 const RATING_COLORS = { "taste-verified": "#3f5f22", strong: "#7fa250", some: "#d99a3d", unknown: "#a89a8b" };
 const GROUP_ORDER = ["drink", "topping", "tea", "quality", "option", "shop"];
 
-const state = { q: "", tags: new Set(), ratings: new Set(), regions: new Set(), openNow: false, specialtyOnly: false, selected: null };
+const state = { q: "", tags: new Set(), ratings: new Set(), regions: new Set(), openNow: false, specialtyOnly: false, verifiedOnly: false, selected: null };
 let D, fuse, map;
 
 init().catch((e) => {
@@ -39,6 +39,7 @@ function buildControls() {
   const toggles = [
     ["openNow", "Open now"],
     ["specialtyOnly", "★ Specialty only"],
+    ["verifiedOnly", "Hide unverified"],
   ];
   quick.innerHTML = toggles.map(([k, l]) => `<button class="toggle" data-k="${k}" aria-pressed="false">${l}</button>`).join("")
     + Object.entries(REGION_LABELS).filter(([r]) => D.shops.some((s) => s.region === r))
@@ -81,7 +82,7 @@ function buildControls() {
 }
 
 function clearAll() {
-  state.tags.clear(); state.ratings.clear(); state.regions.clear(); state.openNow = false; state.specialtyOnly = false; state.q = "";
+  state.tags.clear(); state.ratings.clear(); state.regions.clear(); state.openNow = false; state.specialtyOnly = false; state.verifiedOnly = false; state.q = "";
   document.getElementById("q").value = "";
   document.querySelectorAll("[aria-pressed]").forEach((b) => b.setAttribute("aria-pressed", "false"));
   render();
@@ -100,6 +101,7 @@ function filtered() {
     if (state.regions.size && !state.regions.has(s.region)) return false;
     if (state.ratings.size && !state.ratings.has(s.rating)) return false;
     if (state.openNow && openNow(s) !== true) return false;
+    if (state.verifiedOnly && s.status !== "open") return false;
     for (const tag of state.tags) {
       const hit = s.tags.find((t) => t.tag === tag);
       if (!hit) return false;
@@ -136,7 +138,7 @@ function card(s) {
       <span class="badge q-${s.rating}">${esc(RATING_LABELS[s.rating])}</span>
       ${openBadge}
       ${s.sweetness ? `<span class="badge">🍬 ${esc(s.sweetness.label)}</span>` : ""}
-      ${s.status !== "open" ? `<span class="badge open-no">${esc(s.status)}</span>` : ""}
+      ${s.status === "unverified" ? `<span class="badge" title="Only listed in OpenStreetMap so far; not yet confirmed open">Unverified</span>` : s.status !== "open" ? `<span class="badge open-no">${esc(s.status)}</span>` : ""}
       ${isStale(s) ? `<span class="badge">Needs rescan</span>` : ""}
     </div>
     ${s.signature_drink ? `<div class="sig">Order this: <b>${esc(s.signature_drink.name)}</b></div>` : ""}
@@ -153,7 +155,8 @@ function details(s) {
   const ev = s.tags.map((t) => `<tr><td>${esc(t.meta?.label || t.tag)}${t.level === "specialty" ? " ★" : ""}</td><td>${esc(t.evidence)} <a href="${esc(t.source_url)}" target="_blank" rel="noopener">${esc(host(t.source_url))}</a></td><td class="c">${Math.round(t.confidence * 100)}%</td></tr>`).join("");
   const tastings = s.tastings.length ? s.tastings.map((t) => `<tr><td>${esc(t.date)}</td><td>${esc(t.drink)} · ordered ${t.sugar_ordered_pct ?? "?"}% → tasted ~${t.sweetness_perceived_pct ?? "?"}%</td><td class="c">tea ${t.scores?.tea_flavor ?? "?"}/5</td></tr>`).join("") : "";
   return `<div class="more">
-    <div class="note"><b>Address:</b> ${esc(s.address)}</div>
+    <div class="note"><b>Address:</b> ${s.address ? esc(s.address) + (s.address_source ? " (approx.)" : "") : "pending"}</div>
+    ${s.status === "unverified" ? `<div class="note">Only listed in OpenStreetMap so far, so it may have closed. Tap “Suggest a fix” if you know.</div>` : ""}
     ${s.signature_drink ? `<div class="note"><b>Why this pick:</b> ${esc(s.signature_drink.why)} (<a href="${esc(s.signature_drink.source_url)}" target="_blank" rel="noopener">${esc(host(s.signature_drink.source_url))}</a>)</div>` : ""}
     ${s.quality_notes ? `<div class="note"><b>Quality notes:</b> ${esc(s.quality_notes)}</div>` : ""}
     ${s.notes ? `<div class="note">${esc(s.notes)}</div>` : ""}

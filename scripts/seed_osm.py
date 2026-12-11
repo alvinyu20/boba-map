@@ -105,6 +105,11 @@ def main():
     today = datetime.date.today().isoformat()
     doc = load("shops.json")
     shops = doc["shops"]
+    try:
+        old = load("candidates.json")
+    except FileNotFoundError:
+        old = {}
+    excluded = {e["osm_id"] for e in old.get("excluded", [])}
     by_osm = {s["ids"].get("osm"): s for s in shops if s["ids"].get("osm")}
     candidates, matched = [], 0
     for el in elements:
@@ -118,6 +123,8 @@ def main():
         if not region:
             continue
         osm_id = f"{el['type']}/{el['id']}"
+        if osm_id in excluded:
+            continue
         housenumber = tags.get("addr:housenumber", "")
         shop = by_osm.get(osm_id)
         if not shop:
@@ -128,7 +135,7 @@ def main():
                 sim = difflib.SequenceMatcher(None, norm_name(name), norm_name(s["name"])).ratio()
                 if sim < 0.75:
                     continue
-                same_number = bool(housenumber) and re.search(rf"(^|\D){re.escape(housenumber)}(\D|$)", s["address"]) is not None
+                same_number = bool(housenumber) and re.search(rf"(^|\D){re.escape(housenumber)}(\D|$)", s.get("address") or "") is not None
                 near = s.get("lat") is not None and dist_m(lat, lng, s["lat"], s["lng"]) <= 250
                 far = s.get("lat") is not None and dist_m(lat, lng, s["lat"], s["lng"]) > 1000
                 if (same_number and not far) or near:
@@ -157,7 +164,8 @@ def main():
         })
     candidates.sort(key=lambda c: (c["region"], c["name"].lower()))
     save("shops.json", doc)
-    save("candidates.json", {"source": "OpenStreetMap via Overpass (ODbL)", "fetched": today, "candidates": candidates})
+    save("candidates.json", {"source": "OpenStreetMap via Overpass (ODbL)", "fetched": today, "candidates": candidates,
+                             "excluded": old.get("excluded", []), "manual_leads": old.get("manual_leads", [])})
     print(f"{len(elements)} OSM elements, {matched} matched existing shops, {len(candidates)} new candidates")
 
 
