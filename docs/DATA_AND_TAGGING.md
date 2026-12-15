@@ -12,9 +12,9 @@
 ## Shop record
 ```json
 {
-  "id": "sea-0001",                 // sea-/est-/sth-/tpe- + 4 digits
+  "id": "sea-0001",                 // sea-/est-/sth-/tpe-/tch-/tnn-/cyi-/khh- + 4 digits
   "name": "Seattle Best Tea", "name_zh": null,
-  "region": "seattle",              // seattle | eastside | southside | taipei
+  "region": "seattle",              // seattle | eastside | southside | taipei | taichung | tainan | chiayi | kaohsiung
   "neighborhood": "Chinatown–International District",
   "address": "506 S King St, Seattle, WA 98104",
   "address_source": null,           // "nominatim-reverse (approximate)" when filled from coordinates
@@ -83,7 +83,7 @@ Order the plain jasmine or oolong (or black tea), no milk, 0–30% sugar, light 
 Log the sugar you ordered and how sweet it actually tasted. The site averages the gap per shop into "Runs sweet (+X%)", "True to level" or "Runs light". Optionally score the pearl texture (QQ).
 
 ## Where shop data comes from (pipeline)
-1. **Seed:** `seed-osm.yml` queries OpenStreetMap (Overpass) for all three regions monthly.
+1. **Seed:** `seed-osm.yml` queries OpenStreetMap (Overpass) for the three Seattle-area regions monthly. Taiwan is not seeded from OSM; its shops come from research only.
    - Matches existing shops by the same street number or a distance under 250 m, never by name alone.
    - Writes new finds to `candidates.json`.
    - Skips `excluded` entries.

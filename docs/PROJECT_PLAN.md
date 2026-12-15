@@ -68,7 +68,7 @@ Brainstormed 2026-12-11. ✅ = built.
 **Taiwan trip**
 
 18. Offline-ready installable web app (PWA)
-19. Chinese ordering cheat sheet: sugar levels 全糖 / 少糖 / 半糖 / 微糖 / 無糖 and ice levels 正常冰 / 少冰 / 微冰 / 去冰 / 溫 / 熱
+19. ✅ Chinese ordering cheat sheet (on `taiwan.html`, 2026-12-15): sugar levels 全糖 / 少糖 / 半糖 / 微糖 / 無糖 and ice levels 正常冰 / 少冰 / 微冰 / 去冰 / 溫 / 熱
 20. On-the-go quick-add from a phone. The taste-test issue form partly covers this
 
 ## Roadmap
@@ -77,7 +77,7 @@ Brainstormed 2026-12-11. ✅ = built.
 | Dec 11 | MVP site live, 133 shops across all three areas, Actions automation | ✅ Done |
 | Dec 15–21 | Verify unverified shops. Add the manual leads. Review queue grouped by chain. Fill in hours and signature drinks | Next |
 | Dec 22–28 | Deeper menu scans for independents. Automated monthly menu rescans that feed What's New | Planned |
-| Dec 26–31 | Taipei seed: chain store lists plus per-chain tags. Decide on #18 offline and #19 cheat sheet | Started Dec 15 (11 shops) |
+| Dec 26–31 | Taipei seed: chain store lists plus per-chain tags. Decide on #18 offline and #19 cheat sheet | Started Dec 15: 63 shops in five cities, plus the `taiwan.html` shortlist and cheat sheet |
 | Early Jan | Trip: taste-test and verify in person, log closures | Planned |
 
 ## Taiwan (phase 2) notes
@@ -85,9 +85,9 @@ Brainstormed 2026-12-11. ✅ = built.
 - Chain menus are standardized, so one tagging pass covers hundreds of stores.
 - Shops turn over a lot, so the UI shows "last checked" dates.
 - Needs bilingual names (`name_zh`, already in the schema). The `taipei` region already uses the Asia/Taipei timezone for Open now.
-- Shop ids: `tpe-####`.
+- Shop ids: `tpe-####` (Taipei), `tch-####` (Taichung), `tnn-####` (Tainan), `cyi-####` (Chiayi), `khh-####` (Kaohsiung). All five use the Asia/Taipei timezone.
 
 ## Open questions
 - Should the review queue group by chain, so one approval covers every branch? (Recommended.)
 - Show confidence and "last checked" to visitors (currently shown), or keep them internal?
-- Offline mode (#18) and the cheat sheet (#19) for the Taiwan trip: add them, or skip?
+- Offline mode (#18) for the Taiwan trip: add it, or skip? (The cheat sheet, #19, is built.)

@@ -2,7 +2,7 @@
 
 ## How it fits together
 ```
-data/*.json ──► static site (index.html, whats-new.html, health.html)
+data/*.json ──► static site (index.html, whats-new.html, health.html; taiwan.html is static and reads no data)
      ▲                     │  MapLibre GL + OpenFreeMap tiles, Fuse.js search
      │                     ▼
 GitHub Actions ──► GitHub Pages (https://alvinyu20.github.io/boba-map/)
@@ -16,6 +16,7 @@ GitHub Actions ──► GitHub Pages (https://alvinyu20.github.io/boba-map/)
 | File | What |
 |---|---|
 | `index.html` + `assets/app.js` | Map and list, search, filter chips, toggles (Open now, Specialty only, Hide unverified, regions), shop cards with evidence |
+| `taiwan.html` | Hand-written Taiwan trip shortlist (five cities) and ordering cheat sheet. Plain HTML, no script; edit it by hand when Taiwan shops change |
 | `whats-new.html` | Changelog feed, filterable by shop changes vs dataset updates |
 | `health.html` | Coverage stats, the review queue, and lists of unverified, missing-coordinate, stale, missing-hours and missing-signature shops |
 | `assets/data.js` | Shared logic: data loading, Tea Quality rating, sweetness calibration, open-now (timezone per region), issue-form links |
@@ -29,11 +30,11 @@ GitHub Actions ──► GitHub Pages (https://alvinyu20.github.io/boba-map/)
 | Script | Purpose |
 |---|---|
 | `validate.py` | Schema and taxonomy checks. Run before every commit; CI runs it too |
-| `geocode.py` | Nominatim forward geocoding by address (never by name), plus reverse geocoding for missing addresses. Results must land inside a region box |
+| `geocode.py` | Nominatim forward geocoding by address (never by name), plus reverse geocoding for missing addresses. Results must land inside a region box (`REGIONS` or `GEOCODE_ONLY`). Taiwanese addresses fall back from the full address to the street or lane, which gives `precision: "place"` |
 | `seed_osm.py` | Overpass query (retries across mirrors), matching, hours parsing, and writing `candidates.json` |
 | `add_tasting.py` | Parses the tasting issue form into `tastings.json`. Idempotent per issue number |
 | `gen_taxonomy_doc.py` | Regenerates `docs/TAXONOMY.md` |
-| `common.py` | Shared paths, region bounding boxes, name normalization |
+| `common.py` | Shared paths, region bounding boxes, name normalization. `REGIONS` = Seattle-area boxes (the OSM seed builds its query box from these). `GEOCODE_ONLY` = Taiwan boxes, used only for geocoding checks, so the seed stays Seattle-only |
 
 ## Everyday how-tos
 - **Preview locally:** `python3 -m http.server 8000` → http://localhost:8000
@@ -57,4 +58,5 @@ GitHub Actions ──► GitHub Pages (https://alvinyu20.github.io/boba-map/)
 - **Public Overpass servers often return 502 or 504.** The seed retries across three mirrors with backoff.
 - **OSM hours can have typos** (e.g. `11:00-08:30`). Closing times before opening are only accepted as overnight if they close by 03:00.
 - **Claude's sandbox** can't reach OSM/Nominatim or github.io directly. Network-dependent data steps run in GitHub Actions instead. Links taken from OSM data need approval before Claude can fetch them, so Claude finds the same pages via web search.
+- **Nominatim can't place most Taiwanese house numbers.** On 2026-12-15 every Taiwan match was street-level only, several shops on one street got the same point, and 5 got no match. Fix those with coordinates from a source that has them (`geocode.source: "manual"`), not by guessing.
 - **Pushes from the Actions bot** (GITHUB_TOKEN) don't trigger other workflows, which avoids loops. Each workflow calls the deploy job itself.
