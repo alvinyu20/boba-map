@@ -9,7 +9,7 @@ _Last updated: 2026-12-15. Update this file whenever a batch lands or priorities
 | Metric | Value |
 |---|---|
 | Shops | **196**: Seattle 56 · Eastside 43 · Southside 34 · Taipei 20 · Taichung 14 · Tainan 9 · Chiayi 6 · Kaohsiung 14 |
-| Confirmed open (a current web source lists them) | 57 |
+| Confirmed open (a current web source lists them) | 110 |
 | Unverified (only listed in OpenStreetMap) | 76 |
 | On the map (coordinates) | 133 (25 addresses are approximate, from reverse geocoding) |
 | Menu or sources scanned | 94 |
