@@ -4,6 +4,15 @@ A map of boba / bubble tea shops in Greater Seattle (Seattle, the Eastside and t
 
 **Live site:** https://alvinyu20.github.io/boba-map/
 
+## Docs
+| Doc | What's in it |
+|---|---|
+| [docs/STATUS.md](docs/STATUS.md) | **Current state, known issues, next steps, to-dos.** Start here |
+| [docs/PROJECT_PLAN.md](docs/PROJECT_PLAN.md) | Goals, principles, decisions, ideas backlog, roadmap, Taiwan plans |
+| [docs/DATA_AND_TAGGING.md](docs/DATA_AND_TAGGING.md) | Data files, shop schema, tagging rules, Tea Quality rating, taste-test protocol, pipeline |
+| [docs/TAXONOMY.md](docs/TAXONOMY.md) | Every tag (generated from `data/taxonomy.json`) |
+| [docs/OPERATIONS.md](docs/OPERATIONS.md) | Architecture, scripts, GitHub Actions, how-tos, lessons learned |
+
 ## How it works
 - **Static site** on GitHub Pages: `index.html` (map and list), `whats-new.html` (openings, closures, new drinks), `health.html` (data completeness and the review queue).
 - **Data** lives in `data/`:
@@ -20,6 +29,8 @@ A map of boba / bubble tea shops in Greater Seattle (Seattle, the Eastside and t
 | `build.yml` | every push to `main` | Geocodes missing coordinates (Nominatim), validates data, deploys Pages |
 | `seed-osm.yml` | manual and monthly | Pulls bubble tea shops from OpenStreetMap into `candidates.json`, matches existing shops |
 | `tasting.yml` | "Log a tasting" issue by the repo owner | Appends to `tastings.json`, closes the issue, redeploys |
+
+More detail: [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
 ## Local preview
 ```

@@ -1,6 +1,13 @@
 # Boba Map: notes for Claude
 
-The project plan lives in the claude.ai Project "Boba Map" (`claude/boba-map-project-plan.md`).
+Project docs live in `docs/` and are the source of truth:
+- `docs/STATUS.md`: current state and next steps. Read this first, and update it after every batch or priority change.
+- `docs/PROJECT_PLAN.md`: goals, decisions, backlog, roadmap. Add new decisions to its table.
+- `docs/DATA_AND_TAGGING.md`: schema and full tagging rules (summary below).
+- `docs/OPERATIONS.md`: architecture, Actions, gotchas.
+- `docs/TAXONOMY.md`: generated. Run `python3 scripts/gen_taxonomy_doc.py` after editing `data/taxonomy.json`.
+
+The claude.ai Project "Boba Map" has a copy of the plan; keep it in sync when making big changes.
 
 ## Tagging rules
 - Only use tags that exist in `data/taxonomy.json`. Put new ideas in a `tag_suggestions` list instead of making up tags.
