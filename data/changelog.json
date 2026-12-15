@@ -2,6 +2,25 @@
   "about": "Two kinds of entries. 'world' = something changed at a real shop (opened, closed, moved, new drink). 'data' = something changed in our dataset (shops added, tags rescanned).",
   "entries": [
     {
+      "date": "2026-12-15",
+      "kind": "data",
+      "type": "added",
+      "shop_ids": [
+        "tpe-0001",
+        "tpe-0002",
+        "tpe-0003",
+        "tpe-0004",
+        "tpe-0005",
+        "tpe-0006",
+        "tpe-0007",
+        "tpe-0008",
+        "tpe-0009",
+        "tpe-0010",
+        "tpe-0011"
+      ],
+      "summary": "Taipei seed: 11 shops from tea-forward chains picked for the January trip (Oolong Tea Project / Dejeng, A Nice Holiday, UG, WooTEA, Pinatshiu, Milksha, Chun Shui Tang)."
+    },
+    {
       "date": "2026-12-11",
       "kind": "data",
       "type": "added",

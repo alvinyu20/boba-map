@@ -13,6 +13,11 @@ REGIONS = {
     "eastside": (47.50, -122.24, 47.78, -121.95),
     "southside": (47.33, -122.36, 47.50, -122.14),
 }
+# Areas that are geocoded but kept out of REGIONS, because seed_osm.py builds one
+# bounding box from every REGIONS entry and a Taipei box would make it span the Pacific.
+GEOCODE_ONLY = {
+    "taipei": (24.90, 121.35, 25.25, 121.70),  # Taipei City and nearby New Taipei
+}
 USER_AGENT = "boba-map/0.1 (+https://github.com/alvinyu20/boba-map)"
 
 
@@ -26,6 +31,17 @@ def save(name, obj):
 
 def region_for(lat, lng):
     for r, (s, w, n, e) in REGIONS.items():
+        if s <= lat <= n and w <= lng <= e:
+            return r
+    return None
+
+
+def area_for(lat, lng):
+    """Region for geocoding checks: the Seattle-area REGIONS plus GEOCODE_ONLY areas."""
+    r = region_for(lat, lng)
+    if r:
+        return r
+    for r, (s, w, n, e) in GEOCODE_ONLY.items():
         if s <= lat <= n and w <= lng <= e:
             return r
     return None

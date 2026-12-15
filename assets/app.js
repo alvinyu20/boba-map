@@ -51,6 +51,7 @@ function buildControls() {
     if (b.dataset.region) toggleSet(state.regions, b.dataset.region);
     b.setAttribute("aria-pressed", b.dataset.k ? state[b.dataset.k] : state.regions.has(b.dataset.region));
     render();
+    if (b.dataset.region) fitToShops(filtered());
   });
 
   // Tag filters: only tags that appear in the data, with counts.
@@ -208,6 +209,16 @@ function initMap() {
     map.on("mouseleave", "shops", () => (map.getCanvas().style.cursor = ""));
     updateMap(filtered());
   });
+}
+
+// Move the map to the shops on screen, e.g. from Seattle to Taipei when that region is picked.
+function fitToShops(shops) {
+  if (!map) return;
+  const pts = shops.filter((s) => s.lat != null && s.lng != null);
+  if (!pts.length) return;
+  const b = new maplibregl.LngLatBounds([pts[0].lng, pts[0].lat], [pts[0].lng, pts[0].lat]);
+  for (const s of pts) b.extend([s.lng, s.lat]);
+  map.fitBounds(b, { padding: 50, maxZoom: 14, duration: 800 });
 }
 
 function geo(shops) {

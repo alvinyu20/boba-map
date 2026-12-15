@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "shops": [
     {
       "id": "sea-0001",
@@ -14041,6 +14041,1254 @@
         "osm_id": "node/2316701811",
         "checked": "2026-12-11"
       }
+    },
+    {
+      "id": "tpe-0001",
+      "name": "Oolong Tea Project / Dejeng (Ximen)",
+      "name_zh": "得正 台北西門",
+      "region": "taipei",
+      "neighborhood": "Ximending",
+      "address": "108台北市萬華區西寧南路111號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Oolong Tea Project (得正)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Roasted oolong milk tea with roasted oolong jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+        "why": "TVBS Supertaste editor's pick, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Taiwanese chain with about 30 Taipei stores",
+          "source_url": "https://supertaste.tvbs.com.tw/hot/350077",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Oolong-focused menu built on one tea at three roast levels",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Spring oolong (春烏龍) and roasted oolong (焙烏龍) lines",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:roasted",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Roasted oolong milk tea with roasted oolong tea jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 焙烏龍奶茶 roasted oolong milk tea",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 芝士奶蓋春烏龍, lightly salty cheese foam",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:yogurt",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 優酪春烏龍 yogurt spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:lemon-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 檸檬春烏龍 lemon spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0002",
+      "name": "Oolong Tea Project / Dejeng (Taipei Main Station)",
+      "name_zh": "得正 北車信陽",
+      "region": "taipei",
+      "neighborhood": "Zhongzheng",
+      "address": "100台北市中正區信陽街11號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Oolong Tea Project (得正)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Roasted oolong milk tea with roasted oolong jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+        "why": "TVBS Supertaste editor's pick, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Taiwanese chain with about 30 Taipei stores",
+          "source_url": "https://supertaste.tvbs.com.tw/hot/350077",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Oolong-focused menu built on one tea at three roast levels",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Spring oolong (春烏龍) and roasted oolong (焙烏龍) lines",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:roasted",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Roasted oolong milk tea with roasted oolong tea jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 焙烏龍奶茶 roasted oolong milk tea",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 芝士奶蓋春烏龍, lightly salty cheese foam",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:yogurt",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 優酪春烏龍 yogurt spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:lemon-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 檸檬春烏龍 lemon spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0003",
+      "name": "Oolong Tea Project / Dejeng (Da'an)",
+      "name_zh": "得正 台北大安",
+      "region": "taipei",
+      "neighborhood": "Da'an",
+      "address": "106台北市大安區復興南路一段107巷39號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Oolong Tea Project (得正)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Roasted oolong milk tea with roasted oolong jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+        "why": "TVBS Supertaste editor's pick, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Taiwanese chain with about 30 Taipei stores",
+          "source_url": "https://supertaste.tvbs.com.tw/hot/350077",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Oolong-focused menu built on one tea at three roast levels",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Spring oolong (春烏龍) and roasted oolong (焙烏龍) lines",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:roasted",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Roasted oolong milk tea with roasted oolong tea jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 焙烏龍奶茶 roasted oolong milk tea",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 芝士奶蓋春烏龍, lightly salty cheese foam",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:yogurt",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 優酪春烏龍 yogurt spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:lemon-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 檸檬春烏龍 lemon spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0004",
+      "name": "Oolong Tea Project / Dejeng (Taipei World Trade Center)",
+      "name_zh": "得正 台北世貿",
+      "region": "taipei",
+      "neighborhood": "Xinyi",
+      "address": "110台北市信義區吳興街19號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Oolong Tea Project (得正)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Roasted oolong milk tea with roasted oolong jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+        "why": "TVBS Supertaste editor's pick, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Taiwanese chain with about 30 Taipei stores",
+          "source_url": "https://supertaste.tvbs.com.tw/hot/350077",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Oolong-focused menu built on one tea at three roast levels",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Spring oolong (春烏龍) and roasted oolong (焙烏龍) lines",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:roasted",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Roasted oolong milk tea with roasted oolong tea jelly (焙烏龍奶茶 + 焙烏龍茶凍)",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 焙烏龍奶茶 roasted oolong milk tea",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 芝士奶蓋春烏龍, lightly salty cheese foam",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:yogurt",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 優酪春烏龍 yogurt spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:lemon-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 檸檬春烏龍 lemon spring oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0005",
+      "name": "A Nice Holiday (Yongkang)",
+      "name_zh": "一沐日 台北永康店",
+      "region": "taipei",
+      "neighborhood": "Yongkang St / Da'an",
+      "address": "台北市大安區麗水街8號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "A Nice Holiday (一沐日)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "source_url": "https://www.trvlogue.com/zh-Hant/yi-mu-ri-taipei-review",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Buckwheat tea with powder jelly (蕎麥茶+粉粿)",
+        "why": "Top of Beauty321's 2026 ranking",
+        "source_url": "https://www.beauty321.com/post/70236"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Founded in Taichung in 2012",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Chain-level: Teas use Taiwanese tea leaves; natural flavors over heavy seasoning",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:buckwheat-barley",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: 蕎麥茶 buckwheat tea is the #1 pick and a standout base",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 荔枝烏龍 lychee oolong, 高讚塔烏龍綠",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 島韻紅茶",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 逮丸奶茶 milk tea with mugwort rice cake",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: 蕎麥鮮奶茶 buckwheat fresh milk tea",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:lemon-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 粉粿桂花檸檬 osmanthus lemon with powder jelly",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: 芝士奶蓋烏龍綠",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:taro-balls-mochi",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Chain-level: Signature Taiwanese toppings: 粉粿 powder jelly and 草仔粿 mugwort rice cake",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "option:caffeine-free",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Chain-level: Some caffeine-free options, such as buckwheat tea",
+          "source_url": "https://www.beauty321.com/post/70236",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Hours from a Trvlogue review (Jul 2026, updated Oct 2026).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0006",
+      "name": "UG (Zhongxiao Dunhua)",
+      "name_zh": "UG 樂己 忠孝敦化店",
+      "region": "taipei",
+      "neighborhood": "East District / Da'an",
+      "address": "台北市大安區忠孝東路四段181巷13號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "UG",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "source_url": "https://supertaste.tvbs.com.tw/food/350097",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "UG milk tea with triple-scented jasmine (UG奶茶 三窨十五茉)",
+        "why": "TVBS Supertaste editor's pick, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Taiwanese brand whose first concept store opened in Taipei's East District",
+          "source_url": "https://supertaste.tvbs.com.tw/food/350097",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Pure teas use 100% real tea and can be ordered unsweetened",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:jasmine-green",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: UG奶茶 三窨十五茉, triple-scented with real jasmine flowers",
+          "source_url": "https://supertaste.tvbs.com.tw/food/350097",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 桂花輕烏龍, 蜜桃紅烏龍",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: UG奶茶 is the signature",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 雲頂奶蓋 桂花輕烏龍",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fruit-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: 蜜桃紅烏龍 peach red oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Pure teas can be drunk unsweetened",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:fresh-milk",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Milk tea uses farm-direct fresh milk (牧場直達)",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:brewed-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: Machine-brewed per cup in about 7 seconds",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "option:adjustable-sugar",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Chain-level: Pure teas can be ordered with no sugar",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address and hours from the TVBS page sidebar listing 'UG TEA 忠孝敦化店'; the article itself only says the East District concept store.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0007",
+      "name": "WooTEA (Tonghua flagship)",
+      "name_zh": "五桐號 通化旗艦店",
+      "region": "taipei",
+      "neighborhood": "Da'an",
+      "address": "台北市大安區通化街41號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "WooTEA (五桐號)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": null,
+      "signature_drink": {
+        "name": "Five-tea with almond jelly (杏仁凍五桐茶)",
+        "why": "TVBS Supertaste recommendation, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Taiwanese chain with Taipei branches",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: House tea brewed from a blend of five tea leaves",
+          "source_url": "https://supertaste.tvbs.com.tw/food/326771",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 綠茶凍五桐奶茶",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: 五桐奶霜 cream-foam tea",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:thai-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: 最完美手沖泰奶 hand-brewed Thai milk tea",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:pudding",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Chain-level: Almond jelly (杏仁凍) made by hand daily, simmered 18 hours",
+          "source_url": "https://supertaste.tvbs.com.tw/food/326771",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: Almond jelly handmade daily, simmered 18 hours per the shop",
+          "source_url": "https://supertaste.tvbs.com.tw/food/326771",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address from a 2020 TVBS article (updated 2026-05); no newer source confirms this flagship yet. Almond jelly tagged under topping:pudding as the closest tag; suggest a topping:almond-jelly tag.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0008",
+      "name": "Pinatshiu (Chifeng)",
+      "name_zh": "坪林手 赤峰店",
+      "region": "taipei",
+      "neighborhood": "Zhongshan / Chifeng St",
+      "address": "台北市大同區赤峰街53巷23號1樓",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Pinatshiu (坪林手)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "sun": [
+          [
+            "11:00",
+            "19:45"
+          ]
+        ],
+        "mon": [
+          [
+            "11:00",
+            "19:45"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "19:45"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "19:45"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "19:45"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "20:45"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "20:45"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/67495",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Pinglin Wenshan baozhong (坪林文山包種茶)",
+        "why": "Headline tea in Beauty321's Taiwan-tea roundup",
+        "source_url": "https://www.beauty321.com/post/67561"
+      },
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Two Taipei shops (Chifeng and Wuxing)",
+          "source_url": "https://www.beauty321.com/post/67495",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Taiwanese tea drinks; Pinglin Wenshan baozhong is the headline tea",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:jasmine-green",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "包種茶 baozhong is a lightly oxidized tea, closest to green in this taxonomy",
+          "source_url": "https://www.beauty321.com/post/67495",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "桂花烏龍 osmanthus oolong, 金萱 Jin Xuan",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "坪林文山包種茶 served as a straight tea",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "麥麥拿鐵 latte",
+          "source_url": "https://www.beauty321.com/post/67495",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fruit-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "柳橙冰茶 orange iced tea",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Pinglin Wenshan baozhong (坪林文山包種茶)",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Ice cubes are frozen tea, so drinks get stronger as they melt",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address and hours from Beauty321 (May 2025). Article notes long lines here.",
+      "last_menu_scan": null,
+      "notes": "",
+      "tag_suggestions": [
+        "topping:almond-jelly (杏仁凍, the shop's signature topping)"
+      ]
+    },
+    {
+      "id": "tpe-0009",
+      "name": "Pinatshiu (Wuxing)",
+      "name_zh": "坪林手 吳興店",
+      "region": "taipei",
+      "neighborhood": "Xinyi",
+      "address": "台北市信義區吳興街92號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Pinatshiu (坪林手)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "12:00",
+            "19:30"
+          ]
+        ],
+        "sun": [
+          [
+            "12:00",
+            "19:30"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/67495",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Pinglin Wenshan baozhong (坪林文山包種茶)",
+        "why": "Headline tea in Beauty321's Taiwan-tea roundup",
+        "source_url": "https://www.beauty321.com/post/67561"
+      },
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Two Taipei shops (Chifeng and Wuxing)",
+          "source_url": "https://www.beauty321.com/post/67495",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Taiwanese tea drinks; Pinglin Wenshan baozhong is the headline tea",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "桂花烏龍 osmanthus oolong, 金萱 Jin Xuan",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "坪林文山包種茶 served as a straight tea",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "麥麥拿鐵 latte",
+          "source_url": "https://www.beauty321.com/post/67495",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fruit-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "柳橙冰茶 orange iced tea",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Pinglin Wenshan baozhong (坪林文山包種茶)",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Ice cubes are frozen tea, so drinks get stronger as they melt",
+          "source_url": "https://www.beauty321.com/post/67561",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Address and hours from Beauty321 (May 2025).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0010",
+      "name": "Milksha (Songshan Rd global flagship)",
+      "name_zh": "迷客夏 3.0全球示範店",
+      "region": "taipei",
+      "neighborhood": "Xinyi",
+      "address": "台北市信義區松山路105號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Milksha (迷客夏)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Pearl Taisho black tea latte (珍珠大正紅茶拿鐵)",
+        "why": "TVBS Supertaste recommendation, July 2026",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Taiwanese chain with many Taipei branches",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Black tea lattes: 大正, 伯爵, 娜杯紅茶拿鐵",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Several black tea bases: Earl Grey, Najbei, Taisho",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:earl-grey",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Bergamot-scented Earl Grey base",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: 蜜桃烏龍 peach oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:taro",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: Taro milk with pearls",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:tapioca",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chain-level: 珍珠大正紅茶拿鐵",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:fresh-milk",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Uses fresh milk and no creamer",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "New 3.0 global concept store, opening announced for Oct 28, 2026 (TVBS).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0011",
+      "name": "Chun Shui Tang (Huashan 1914)",
+      "name_zh": "春水堂 華山店",
+      "region": "taipei",
+      "neighborhood": "Zhongzheng / Huashan",
+      "address": "台北市中正區八德路一段1號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Chun Shui Tang (春水堂)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Pearl milk tea",
+        "why": "The chain's signature",
+        "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Chain-level: Taiwanese teahouse chain",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:food",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Chain-level: Sit-down teahouse with food",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Chain-level: Says it created pearl milk tea",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:tapioca",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Chain-level: Pearl milk tea",
+          "source_url": "https://www.justaiwantour.com/best-bubble-tea-taipei/",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Huashan 1914 Creative Park, Building 中1B, opened Aug 2023 (TVBS).",
+      "last_menu_scan": null,
+      "notes": ""
     }
   ]
 }

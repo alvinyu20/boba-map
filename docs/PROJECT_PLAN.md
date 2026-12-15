@@ -30,6 +30,8 @@ A map website of every boba / bubble tea spot in a city. Shops are searchable by
 | 2026-12-11 | Taste tests are logged through a prefilled GitHub Issue form. Only the repo owner's issues get logged |
 | 2026-12-11 | Geocode by address only, never by shop name, because OSM keeps stale entries |
 | 2026-12-15 | The repo `docs/` folder is the source of truth for project documentation |
+| 2026-12-15 | Taipei starts with tea-forward chains similar to Alvin's favorites (Oolong Tea Project / 得正 and A Nice Holiday / 一沐日), a few branches each, rather than every chain store |
+| 2026-12-15 | Taipei is geocoded through a separate box (`GEOCODE_ONLY` in `scripts/common.py`), kept out of `REGIONS` so the monthly OSM seed stays Seattle-only |
 
 ## Ideas backlog
 Brainstormed 2026-12-11. ✅ = built.
@@ -74,7 +76,7 @@ Brainstormed 2026-12-11. ✅ = built.
 | Dec 11 | MVP site live, 133 shops across all three areas, Actions automation | ✅ Done |
 | Dec 15–21 | Verify unverified shops. Add the manual leads. Review queue grouped by chain. Fill in hours and signature drinks | Next |
 | Dec 22–28 | Deeper menu scans for independents. Automated monthly menu rescans that feed What's New | Planned |
-| Dec 26–31 | Taipei seed: chain store lists plus per-chain tags. Decide on #18 offline and #19 cheat sheet | Planned |
+| Dec 26–31 | Taipei seed: chain store lists plus per-chain tags. Decide on #18 offline and #19 cheat sheet | Started Dec 15 (11 shops) |
 | Early Jan | Trip: taste-test and verify in person, log closures | Planned |
 
 ## Taiwan (phase 2) notes
