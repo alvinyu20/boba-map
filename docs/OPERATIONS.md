@@ -53,6 +53,7 @@ GitHub Actions ──► GitHub Pages (https://alvinyu20.github.io/boba-map/)
   - match OSM entries by street number or distance, never by name
   - mark OSM-only shops `unverified`
 - **`deploy-pages` needs `actions: read`** when workflow permissions are set explicitly. Without it, it reports that no artifact was found.
+- **Re-running a failed deploy job** used to leave two `github-pages` artifacts in one run, which made deploy-pages fail. The artifact name now includes `run_attempt`. If a deploy fails with "Fetching artifact metadata failed", check githubstatus.com and re-run. That error has been transient (2026-12-15).
 - **Public Overpass servers often return 502 or 504.** The seed retries across three mirrors with backoff.
 - **OSM hours can have typos** (e.g. `11:00-08:30`). Closing times before opening are only accepted as overnight if they close by 03:00.
 - **Claude's sandbox** can't reach OSM/Nominatim or github.io directly. Network-dependent data steps run in GitHub Actions instead. Links taken from OSM data need approval before Claude can fetch them, so Claude finds the same pages via web search.
