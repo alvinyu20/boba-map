@@ -18044,8 +18044,8 @@
       "region": "taipei",
       "neighborhood": "Neihu",
       "address": "台北市內湖區江南街99號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.077148,
+      "lng": 121.577244,
       "website": null,
       "menu_urls": [],
       "chain": "Ba Yao He Cha (八曜和茶)",
@@ -18128,7 +18128,14 @@
       "quality_notes": "",
       "internal_notes": "Opens Dec 18, 2026 per TVBS (Dec 7, 2026). Set to open once confirmed.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市內湖區江南街",
+        "precision": "place",
+        "match": "江南街, 港墘里, 內湖區, 臺北市, 西湖次分區, 114034, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0017",
@@ -18137,8 +18144,8 @@
       "region": "taipei",
       "neighborhood": "Zhongshan / Liaoning St",
       "address": "台北市中山區遼寧街46號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.056169,
+      "lng": 121.542161,
       "website": null,
       "menu_urls": [],
       "chain": "Lai Ri Fang Cha (來日方茶)",
@@ -18253,7 +18260,14 @@
       "quality_notes": "",
       "internal_notes": "Tainan brand's first Taipei store (TVBS, Nov 21, 2026). Hours are trial hours.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市中山區遼寧街",
+        "precision": "place",
+        "match": "遼寧街, 龍洲里, 中山區, 朱厝崙, 臺北市, 長春次分區, 104112, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0018",
@@ -18262,8 +18276,8 @@
       "region": "taipei",
       "neighborhood": "Zhongshan",
       "address": "台北市中山區南京西路14號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.052502,
+      "lng": 121.521353,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18308,7 +18322,14 @@
       "quality_notes": "",
       "internal_notes": "Counter at Eslite Nanxi 1F (PopDaily, Dec 2025).",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市中山區南京西路",
+        "precision": "place",
+        "match": "南京西路, 民安里, 中山區, 南西商圈, 臺北市, 林森次分區, 104002, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0019",
@@ -18380,8 +18401,8 @@
       "region": "taipei",
       "neighborhood": "Zhongshan",
       "address": "台北市中山區中山北路二段20巷23號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.053548,
+      "lng": 121.52155,
       "website": null,
       "menu_urls": [],
       "chain": "SOMA",
@@ -18426,7 +18447,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市中山區中山北路二段20巷",
+        "precision": "place",
+        "match": "中山北路二段20巷, 民安里, 中山區, 南西商圈, 臺北市, 林森次分區, 104002, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0007",
@@ -18435,8 +18463,8 @@
       "region": "taichung",
       "neighborhood": "Xitun",
       "address": "台中市西屯區文華路2-2號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.17706,
+      "lng": 120.64662,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18489,7 +18517,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市西屯區文華路",
+        "precision": "place",
+        "match": "文華路, 逢福里, 西屯區, 水湳經貿園區, 臺中市, 40743, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0008",
@@ -18498,8 +18533,8 @@
       "region": "taichung",
       "neighborhood": "South District",
       "address": "台中市南區忠孝路218號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.129002,
+      "lng": 120.680545,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18544,7 +18579,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市南區忠孝路",
+        "precision": "place",
+        "match": "忠孝路, 城隍里, 南區, 臺中市, 402, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0009",
@@ -18553,8 +18595,8 @@
       "region": "taichung",
       "neighborhood": "Xitun",
       "address": "台中市西屯區福星路330-6號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.180572,
+      "lng": 120.645055,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18591,7 +18633,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市西屯區福星路",
+        "precision": "place",
+        "match": "福星路, 西平里, 西屯區, 水湳經貿園區, 臺中市, 407033, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0010",
@@ -18600,8 +18649,8 @@
       "region": "taichung",
       "neighborhood": "West District",
       "address": "台中市西區公正路191號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.149019,
+      "lng": 120.663084,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18638,7 +18687,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市西區公正路",
+        "precision": "place",
+        "match": "公正路, 中興里, 西區, 田心, 臺中市, 403, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0011",
@@ -18647,8 +18703,8 @@
       "region": "taichung",
       "neighborhood": "West District",
       "address": "台中市西區精誠路31號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.140787,
+      "lng": 120.654893,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18693,7 +18749,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市西區精誠路",
+        "precision": "place",
+        "match": "精誠路, 大忠里, 西區, 田心, 臺中市, 403, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0012",
@@ -18702,8 +18765,8 @@
       "region": "taichung",
       "neighborhood": "Beitun",
       "address": "台中市北屯區昌平路二段2-7號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.185346,
+      "lng": 120.687022,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18740,7 +18803,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市北屯區昌平路二段",
+        "precision": "place",
+        "match": "昌平路二段, 松強里, 北屯區, 臺中市, 406, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0013",
@@ -18749,8 +18819,8 @@
       "region": "taichung",
       "neighborhood": "North District",
       "address": "台中市北區西屯路一段445號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.16261,
+      "lng": 120.663767,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18795,7 +18865,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市北區西屯路一段",
+        "precision": "place",
+        "match": "西屯路一段, 明德里, 北區, 臺中市, 404, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tch-0014",
@@ -18804,8 +18881,8 @@
       "region": "taichung",
       "neighborhood": "East District",
       "address": "台中市東區復興路四段156號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.138374,
+      "lng": 120.689847,
       "website": null,
       "menu_urls": [],
       "chain": "Lianwa Liang Cha (煉瓦良茶)",
@@ -18904,7 +18981,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台中市東區復興路四段",
+        "precision": "place",
+        "match": "復興路四段, 泉源里, 東區, 臺中市, 401, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tnn-0006",
@@ -18913,8 +18997,8 @@
       "region": "tainan",
       "neighborhood": "West Central",
       "address": "台南市中西區府前路一段373號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.989009,
+      "lng": 120.20615,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -18959,7 +19043,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台南市中西區府前路一段",
+        "precision": "place",
+        "match": "府前路一段, 郡王里, 中西區, 臺南市, 700, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tnn-0007",
@@ -18968,8 +19059,8 @@
       "region": "tainan",
       "neighborhood": "West Central",
       "address": "台南市中西區西門路二段179-1號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.993594,
+      "lng": 120.198975,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19014,7 +19105,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台南市中西區西門路二段",
+        "precision": "place",
+        "match": "西門路二段, 南美里, 中西區, 大港寮, 臺南市, 700, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tnn-0008",
@@ -19023,8 +19121,8 @@
       "region": "tainan",
       "neighborhood": "Yongkang",
       "address": "台南市永康區中山南路488號",
-      "lat": null,
-      "lng": null,
+      "lat": 23.02435,
+      "lng": 120.253715,
       "website": null,
       "menu_urls": [],
       "chain": "Rixi Tea (日希好茶)",
@@ -19061,7 +19159,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台南市永康區中山南路",
+        "precision": "place",
+        "match": "中山南路, 永康里, 永康區, 臺南市, 710, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tnn-0009",
@@ -19070,8 +19175,8 @@
       "region": "tainan",
       "neighborhood": "West Central",
       "address": "台南市中西區西門路二段56號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.993594,
+      "lng": 120.198975,
       "website": null,
       "menu_urls": [],
       "chain": "Jipin Tea (極品茶)",
@@ -19153,7 +19258,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台南市中西區西門路二段",
+        "precision": "place",
+        "match": "西門路二段, 南美里, 中西區, 大港寮, 臺南市, 700, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0006",
@@ -19162,8 +19274,8 @@
       "region": "kaohsiung",
       "neighborhood": "Yancheng",
       "address": "高雄市鹽埕區新樂街99號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.623511,
+      "lng": 120.288421,
       "website": null,
       "menu_urls": [],
       "chain": "Hua Da Milk Tea (樺達奶茶)",
@@ -19254,7 +19366,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市鹽埕區新樂街",
+        "precision": "place",
+        "match": "高雄市立鹽埕國民中學, 46, 新樂街, 育仁里, 鹽埕區, 高雄市, 803007, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0007",
@@ -19263,8 +19382,8 @@
       "region": "kaohsiung",
       "neighborhood": "Yancheng",
       "address": "高雄市鹽埕區新樂街173號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.623511,
+      "lng": 120.288421,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19347,7 +19466,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市鹽埕區新樂街",
+        "precision": "place",
+        "match": "高雄市立鹽埕國民中學, 46, 新樂街, 育仁里, 鹽埕區, 高雄市, 803007, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0008",
@@ -19356,8 +19482,8 @@
       "region": "kaohsiung",
       "neighborhood": "Gushan",
       "address": "高雄市鼓山區青海路342號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.65112,
+      "lng": 120.291656,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19438,7 +19564,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市鼓山區青海路",
+        "precision": "place",
+        "match": "民主進步黨高雄市黨部, 青海路, 南美術館里, 鼓山區, 高雄市, 804, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0009",
@@ -19447,8 +19580,8 @@
       "region": "kaohsiung",
       "neighborhood": "Qianzhen",
       "address": "高雄市前鎮區光華二路443號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.610385,
+      "lng": 120.318535,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19531,7 +19664,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市前鎮區光華二路",
+        "precision": "place",
+        "match": "高雄市立中正高級工業職業學校, 80, 光華二路, 竹西里, 前鎮區, 高雄市, 806, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0010",
@@ -19540,8 +19680,8 @@
       "region": "kaohsiung",
       "neighborhood": "Sanmin",
       "address": "高雄市三民區澄清路693號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.644697,
+      "lng": 120.346408,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19632,7 +19772,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市三民區澄清路",
+        "precision": "place",
+        "match": "澄清路, 本揚里, 三民區, 高雄市, 807, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0011",
@@ -19641,8 +19788,8 @@
       "region": "kaohsiung",
       "neighborhood": "Zuoying",
       "address": "高雄市左營區裕誠路243號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.66692,
+      "lng": 120.301623,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19733,7 +19880,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市左營區裕誠路",
+        "precision": "place",
+        "match": "高雄市立三民高級家事商業職業學校, 1102, 裕誠路, 明誠里, 鼓山區, 高雄市, 81366, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "khh-0012",
@@ -19901,8 +20055,8 @@
       "region": "kaohsiung",
       "neighborhood": "Sanmin",
       "address": "高雄市三民區鼎華路208號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.652274,
+      "lng": 120.316259,
       "website": null,
       "menu_urls": [],
       "chain": null,
@@ -19985,7 +20139,14 @@
       "quality_notes": "",
       "internal_notes": "",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "高雄市三民區鼎華路",
+        "precision": "place",
+        "match": "鼎華路, 灣復里, 三民區, 高雄市, 807, 臺灣",
+        "checked": "2026-12-15"
+      }
     }
   ]
 }
