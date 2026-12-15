@@ -14049,8 +14049,8 @@
       "region": "taipei",
       "neighborhood": "Ximending",
       "address": "108台北市萬華區西寧南路111號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.044211,
+      "lng": 121.506353,
       "website": null,
       "menu_urls": [],
       "chain": "Oolong Tea Project (得正)",
@@ -14135,7 +14135,14 @@
       "quality_notes": "",
       "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市萬華區西寧南路",
+        "precision": "place",
+        "match": "西寧南路, 萬壽里, 萬華區, 臺北市, 西門次分區, 10844, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0002",
@@ -14144,8 +14151,8 @@
       "region": "taipei",
       "neighborhood": "Zhongzheng",
       "address": "100台北市中正區信陽街11號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.044643,
+      "lng": 121.516023,
       "website": null,
       "menu_urls": [],
       "chain": "Oolong Tea Project (得正)",
@@ -14230,7 +14237,14 @@
       "quality_notes": "",
       "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市中正區信陽街",
+        "precision": "place",
+        "match": "信陽街, 黎明里, 中正區, 台北站前, 臺北市, 城內次分區, 100007, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0003",
@@ -14239,8 +14253,8 @@
       "region": "taipei",
       "neighborhood": "Da'an",
       "address": "106台北市大安區復興南路一段107巷39號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.043596,
+      "lng": 121.545349,
       "website": null,
       "menu_urls": [],
       "chain": "Oolong Tea Project (得正)",
@@ -14325,7 +14339,14 @@
       "quality_notes": "",
       "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市大安區復興南路一段107巷",
+        "precision": "place",
+        "match": "復興南路一段107巷, 光武里, 大安區, 東區商圈, 臺北市, 敦南次分區, 106233, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0004",
@@ -14334,8 +14355,8 @@
       "region": "taipei",
       "neighborhood": "Xinyi",
       "address": "110台北市信義區吳興街19號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.025991,
+      "lng": 121.56631,
       "website": null,
       "menu_urls": [],
       "chain": "Oolong Tea Project (得正)",
@@ -14420,7 +14441,14 @@
       "quality_notes": "",
       "internal_notes": "Address from the TVBS store list (Jul 2026), which says the brand's site is authoritative. Hours there are chain-wide (10:00-21:30, varies by store), so not stored.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市信義區吳興街",
+        "precision": "place",
+        "match": "吳興街, 惠安里, 信義區, 三張犁, 臺北市, 吳興次分區, 110017, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0005",
@@ -14429,8 +14457,8 @@
       "region": "taipei",
       "neighborhood": "Yongkang St / Da'an",
       "address": "台北市大安區麗水街8號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.031809,
+      "lng": 121.528871,
       "website": null,
       "menu_urls": [],
       "chain": "A Nice Holiday (一沐日)",
@@ -14585,7 +14613,14 @@
       "quality_notes": "",
       "internal_notes": "Hours from a Trvlogue review (Jul 2026, updated Oct 2026).",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市大安區麗水街",
+        "precision": "place",
+        "match": "麗水街, 永康里, 大安區, 臺北市, 和平次分區, 106007, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0006",
@@ -14594,8 +14629,8 @@
       "region": "taipei",
       "neighborhood": "East District / Da'an",
       "address": "台北市大安區忠孝東路四段181巷13號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.043044,
+      "lng": 121.550799,
       "website": null,
       "menu_urls": [],
       "chain": "UG",
@@ -14750,7 +14785,14 @@
       "quality_notes": "",
       "internal_notes": "Address and hours from the TVBS page sidebar listing 'UG TEA 忠孝敦化店'; the article itself only says the East District concept store.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市大安區忠孝東路四段181巷",
+        "precision": "place",
+        "match": "忠孝東路四段181巷, 建安里, 大安區, 東區商圈, 臺北市, 敦南次分區, 10690, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0007",
@@ -14759,8 +14801,8 @@
       "region": "taipei",
       "neighborhood": "Da'an",
       "address": "台北市大安區通化街41號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.028728,
+      "lng": 121.553812,
       "website": null,
       "menu_urls": [],
       "chain": "WooTEA (五桐號)",
@@ -14837,7 +14879,14 @@
       "quality_notes": "",
       "internal_notes": "Address from a 2020 TVBS article (updated 2026-05); no newer source confirms this flagship yet. Almond jelly tagged under topping:pudding as the closest tag; suggest a topping:almond-jelly tag.",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市大安區通化街",
+        "precision": "place",
+        "match": "通化街, 通安里, 大安區, 臺北市, 安和次分區, 10677, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0008",
@@ -14846,8 +14895,8 @@
       "region": "taipei",
       "neighborhood": "Zhongshan / Chifeng St",
       "address": "台北市大同區赤峰街53巷23號1樓",
-      "lat": null,
-      "lng": null,
+      "lat": 25.056162,
+      "lng": 121.52007,
       "website": null,
       "menu_urls": [],
       "chain": "Pinatshiu (坪林手)",
@@ -14989,7 +15038,14 @@
       "notes": "",
       "tag_suggestions": [
         "topping:almond-jelly (杏仁凍, the shop's signature topping)"
-      ]
+      ],
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市大同區赤峰街53巷",
+        "precision": "place",
+        "match": "赤峰街53巷, 光能里, 大同區, 建成, 臺北市, 建成次分區, 103017, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0009",
@@ -14998,8 +15054,8 @@
       "region": "taipei",
       "neighborhood": "Xinyi",
       "address": "台北市信義區吳興街92號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.025991,
+      "lng": 121.56631,
       "website": null,
       "menu_urls": [],
       "chain": "Pinatshiu (坪林手)",
@@ -15130,7 +15186,14 @@
       "quality_notes": "",
       "internal_notes": "Address and hours from Beauty321 (May 2025).",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市信義區吳興街",
+        "precision": "place",
+        "match": "吳興街, 惠安里, 信義區, 三張犁, 臺北市, 吳興次分區, 110017, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0010",
@@ -15139,8 +15202,8 @@
       "region": "taipei",
       "neighborhood": "Xinyi",
       "address": "台北市信義區松山路105號",
-      "lat": null,
-      "lng": null,
+      "lat": 25.037911,
+      "lng": 121.578154,
       "website": null,
       "menu_urls": [],
       "chain": "Milksha (迷客夏)",
@@ -15225,7 +15288,14 @@
       "quality_notes": "",
       "internal_notes": "New 3.0 global concept store, opening announced for Oct 28, 2026 (TVBS).",
       "last_menu_scan": null,
-      "notes": ""
+      "notes": "",
+      "geocode": {
+        "source": "nominatim",
+        "query": "台北市信義區松山路",
+        "precision": "place",
+        "match": "松山路, 松光里, 信義區, 臺北市, 福德次分區, 110028, 臺灣",
+        "checked": "2026-12-15"
+      }
     },
     {
       "id": "tpe-0011",
