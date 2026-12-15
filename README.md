@@ -14,7 +14,7 @@ A map of boba / bubble tea shops in Greater Seattle (Seattle, the Eastside and t
 | [docs/OPERATIONS.md](docs/OPERATIONS.md) | Architecture, scripts, GitHub Actions, how-tos, lessons learned |
 
 ## How it works
-- **Static site** on GitHub Pages: `index.html` (map and list), `whats-new.html` (openings, closures, new drinks), `health.html` (data completeness and the review queue).
+- **Static site** on GitHub Pages: `index.html` (map and list), `taiwan.html` (Taiwan trip shortlist), `whats-new.html` (openings, closures, new drinks), `health.html` (data completeness and the review queue).
 - **Data** lives in `data/`:
   - `taxonomy.json`: the tag list. Every tag a shop gets must exist here.
   - `shops.json`: one record per shop. Every tag has `level` (offers/specialty), `confidence`, `evidence` and `source_url`.
