@@ -1,7 +1,7 @@
 // Shared data helpers for all pages.
 export const REPO = "alvinyu20/boba-map";
-export const TZ = { seattle: "America/Los_Angeles", eastside: "America/Los_Angeles", southside: "America/Los_Angeles", taipei: "Asia/Taipei" };
-export const REGION_LABELS = { seattle: "Seattle", eastside: "Eastside", southside: "Southside", taipei: "Taipei" };
+export const TZ = { seattle: "America/Los_Angeles", eastside: "America/Los_Angeles", southside: "America/Los_Angeles", taipei: "Asia/Taipei", taichung: "Asia/Taipei", tainan: "Asia/Taipei", chiayi: "Asia/Taipei", kaohsiung: "Asia/Taipei" };
+export const REGION_LABELS = { seattle: "Seattle", eastside: "Eastside", southside: "Southside", taipei: "Taipei", taichung: "Taichung", tainan: "Tainan", chiayi: "Chiayi", kaohsiung: "Kaohsiung" };
 export const RATING_LABELS = {
   "taste-verified": "Taste-verified",
   strong: "Strong quality signals",

@@ -8,7 +8,7 @@ _Last updated: 2026-12-15. Update this file whenever a batch lands or priorities
 ### Data (as of 2026-12-15)
 | Metric | Value |
 |---|---|
-| Shops | **144**: Seattle 56 · Eastside 43 · Southside 34 · Taipei 11 |
+| Shops | **170**: Seattle 56 · Eastside 43 · Southside 34 · Taipei 15 · Taichung 6 · Tainan 5 · Chiayi 6 · Kaohsiung 5 |
 | Confirmed open (a current web source lists them) | 57 |
 | Unverified (only listed in OpenStreetMap) | 76 |
 | On the map (coordinates) | 133 (25 addresses are approximate, from reverse geocoding) |
@@ -52,6 +52,7 @@ _Last updated: 2026-12-15. Update this file whenever a batch lands or priorities
    - Find Taipei addresses for the manual leads: Woolong 烏弄, Da Ming 大茗, Chunfunhow 春芳號, KEBUKE 可不可. CHICHA San Chen's only Taiwan shop found is in Taichung.
    - Confirm WooTEA's Tonghua flagship is still open (only a 2020 source).
    - Bigger chains from the plan (50嵐, 清心福全, 麻古, CoCo, 茶湯會) are not added yet.
+   - **Dec 15, later:** added Taichung, Tainan, Chiayi and Kaohsiung as regions (`GEOCODE_ONLY` boxes, Asia/Taipei time), plus 4 more Taipei shops. Picks lean toward what Alvin likes in Seattle: Molly Tea, CHICHA San Chen and UG, meaning jasmine and oolong with fresh milk. Chiayi's only source is from 2023, so those shops are `unverified`.
    - Decide on #18 offline mode and #19 ordering cheat sheet before the trip.
 8. Nice-to-haves from the backlog: pearl QQ score display, per-drink quality notes, transit filter.
 
@@ -63,6 +64,7 @@ _Last updated: 2026-12-15. Update this file whenever a batch lands or priorities
 - [ ] Decide: review queue grouped by chain? Automated rescans with an API key? Offline mode and cheat sheet for Taiwan?
 
 ## Change log of this file
+- **2026-12-15:** Four more Taiwan cities and 26 shops.
 - **2026-12-15:** Taipei seed of 11 shops; geocoder accepts Taiwanese addresses; map moves to the region you pick.
 - **2026-12-15:** Docs moved into the repo. Corrected counts: 57 confirmed / 76 unverified, after Timeless Tea Capitol Hill was flagged.
 - **2026-12-11:** MVP launched. 9-shop pilot, then 124 more shops across all three regions.

@@ -8,7 +8,7 @@ This file holds the goals, decisions and roadmap. For where things stand today a
 A map website of every boba / bubble tea spot in a city. Shops are searchable by the drinks they have and what they specialize in, and filterable on the map. The site cares about **tea quality**, meaning brewed tea and real ingredients rather than powders, and shows its evidence for every claim.
 
 - **Phase 1: Greater Seattle.** Seattle, the Eastside (Bellevue, Redmond, Kirkland, Issaquah, Woodinville, Bothell) and the Southside (Tukwila, SeaTac, Renton, Kent, Burien).
-- **Phase 2: Taipei**, set up before Alvin's Taiwan trip in early January 2027.
+- **Phase 2: Taiwan** (Taipei, Taichung, Tainan, Chiayi, Kaohsiung), set up before Alvin's Taiwan trip in early January 2027.
 
 ## Principles
 1. **Evidence over guesses.** Every tag has a source link, an evidence snippet, a confidence score and a checked date. If we don't know, we say "unknown" rather than guess.
@@ -32,6 +32,7 @@ A map website of every boba / bubble tea spot in a city. Shops are searchable by
 | 2026-12-15 | The repo `docs/` folder is the source of truth for project documentation |
 | 2026-12-15 | Taipei starts with tea-forward chains similar to Alvin's favorites (Oolong Tea Project / 得正 and A Nice Holiday / 一沐日), a few branches each, rather than every chain store |
 | 2026-12-15 | Taipei is geocoded through a separate box (`GEOCODE_ONLY` in `scripts/common.py`), kept out of `REGIONS` so the monthly OSM seed stays Seattle-only |
+| 2026-12-15 | Taiwan covers Taipei, Taichung, Tainan, Chiayi and Kaohsiung. Taste profile for picks: Seattle favorites Molly Tea, CHICHA San Chen and UG (fragrant jasmine/oolong, fresh milk), plus Oolong Tea Project and A Nice Holiday |
 
 ## Ideas backlog
 Brainstormed 2026-12-11. ✅ = built.

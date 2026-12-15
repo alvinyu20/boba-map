@@ -15359,6 +15359,2508 @@
       "internal_notes": "Huashan 1914 Creative Park, Building 中1B, opened Aug 2023 (TVBS).",
       "last_menu_scan": null,
       "notes": ""
+    },
+    {
+      "id": "tpe-0012",
+      "name": "60+ tea shop",
+      "name_zh": "60⁺ tea shop",
+      "region": "taipei",
+      "neighborhood": "Zhongshan / Chifeng St",
+      "address": "台北市大同區赤峰街33巷9號1樓",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Red oolong fresh milk tea (紅烏龍鮮奶茶)",
+        "why": "Vogue HK's pick",
+        "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/"
+      },
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Owner-run shop with its own managed tea gardens",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Single-origin Taiwanese teas, roasted in-house by the owner",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "紅烏龍鮮奶茶 red oolong fresh milk tea",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "紅烏龍鮮奶茶; milk balanced so it doesn't mask the tea",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Single-origin teas from the owner's own gardens",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:loose-leaf",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Owner roasts the leaves in-house",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Vogue HK article (Jul 2024, updated Nov 2025).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0013",
+      "name": "SHISHENG Aged Milk Tea (Shuangcheng)",
+      "name_zh": "十盛熟成奶茶 雙城店",
+      "region": "taipei",
+      "neighborhood": "Zhongshan",
+      "address": "台北市中山區雙城街15-3號1樓",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "SHISHENG (十盛熟成奶茶)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Roasted tea milk tea (焙茶奶茶)",
+        "why": "Vogue HK's pick",
+        "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/"
+      },
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Milk tea specialist built on roasted tea",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Milk base from Hokkaido Tokachi dairy",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:roasted",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "焙茶奶茶, tea roasted to reduce astringency",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:fresh-milk",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Hokkaido Tokachi dairy milk base",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Handmade soy milk curd topping",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Second branch: 北投區石牌路二段42號 (Vogue HK).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0014",
+      "name": "Sanbai Jasmine Tea (Minquan)",
+      "name_zh": "三白茉莉茶飲專賣店 松山民權店",
+      "region": "taipei",
+      "neighborhood": "Songshan",
+      "address": "台北市松山區民權東路三段103巷35號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Sanbai (三白茉莉)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Ten-scent jasmine (十薰茉莉)",
+        "why": "Top seller per the article",
+        "source_url": "https://tw.news.yahoo.com/%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%89%8B%E6%90%96%E5%BA%97%E6%8E%A8%E8%96%A6-%E5%8F%B0%E5%8C%97%E8%8C%89%E8%8E%89%E8%8A%B1%E8%8C%B6%E9%A6%99%E5%BE%81%E6%9C%8D%E8%80%81%E8%8C%B6%E6%8E%A7%E8%88%87%E6%96%B0%E6%89%8B%E5%91%B3%E8%95%BE-093607242.html"
+      },
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.6,
+          "evidence": "Jasmine tea specialist",
+          "source_url": "https://tw.news.yahoo.com/%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%89%8B%E6%90%96%E5%BA%97%E6%8E%A8%E8%96%A6-%E5%8F%B0%E5%8C%97%E8%8C%89%E8%8E%89%E8%8A%B1%E8%8C%B6%E9%A6%99%E5%BE%81%E6%9C%8D%E8%80%81%E8%8C%B6%E6%8E%A7%E8%88%87%E6%96%B0%E6%89%8B%E5%91%B3%E8%95%BE-093607242.html",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:jasmine-green",
+          "level": "specialty",
+          "confidence": 0.6,
+          "evidence": "十薰茉莉, Taiwanese green tea scented ten times with jasmine",
+          "source_url": "https://tw.news.yahoo.com/%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%89%8B%E6%90%96%E5%BA%97%E6%8E%A8%E8%96%A6-%E5%8F%B0%E5%8C%97%E8%8C%89%E8%8E%89%E8%8A%B1%E8%8C%B6%E9%A6%99%E5%BE%81%E6%9C%8D%E8%80%81%E8%8C%B6%E6%8E%A7%E8%88%87%E6%96%B0%E6%89%8B%E5%91%B3%E8%95%BE-093607242.html",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Jasmine from Huatan, Changhua",
+          "source_url": "https://tw.news.yahoo.com/%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%89%8B%E6%90%96%E5%BA%97%E6%8E%A8%E8%96%A6-%E5%8F%B0%E5%8C%97%E8%8C%89%E8%8E%89%E8%8A%B1%E8%8C%B6%E9%A6%99%E5%BE%81%E6%9C%8D%E8%80%81%E8%8C%B6%E6%8E%A7%E8%88%87%E6%96%B0%E6%89%8B%E5%91%B3%E8%95%BE-093607242.html",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "蕨餅奶茶 milk tea with bracken mochi",
+          "source_url": "https://tw.news.yahoo.com/%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%89%8B%E6%90%96%E5%BA%97%E6%8E%A8%E8%96%A6-%E5%8F%B0%E5%8C%97%E8%8C%89%E8%8E%89%E8%8A%B1%E8%8C%B6%E9%A6%99%E5%BE%81%E6%9C%8D%E8%80%81%E8%8C%B6%E6%8E%A7%E8%88%87%E6%96%B0%E6%89%8B%E5%91%B3%E8%95%BE-093607242.html",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Handmade bracken (fern starch) mochi",
+          "source_url": "https://tw.news.yahoo.com/%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%89%8B%E6%90%96%E5%BA%97%E6%8E%A8%E8%96%A6-%E5%8F%B0%E5%8C%97%E8%8C%89%E8%8E%89%E8%8A%B1%E8%8C%B6%E9%A6%99%E5%BE%81%E6%9C%8D%E8%80%81%E8%8C%B6%E6%8E%A7%E8%88%87%E6%96%B0%E6%89%8B%E5%91%B3%E8%95%BE-093607242.html",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Only source reads like a marketing placement (photos credited to a marketing firm, Jun 2025), so all tags capped at 0.6. Second branch 中山區農安街2巷20-32號.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tpe-0015",
+      "name": "JiangTea",
+      "name_zh": "江山野放茶",
+      "region": "taipei",
+      "neighborhood": "Zhonghe, New Taipei (near Jingan MRT)",
+      "address": "新北市中和區景安路175-1號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Green tea with custard foam (布蕾蓋)",
+        "why": "Vogue HK's pick",
+        "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/"
+      },
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "Uses wild-grown (野放) tea leaves",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:jasmine-green",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Unsweetened green tea base",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Red tea with soy milk foam (豆乳蓋)",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "布蕾蓋 custard foam and 豆乳蓋 soy milk foam",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Wild-grown tea leaves",
+          "source_url": "https://www.voguehk.com/zh/article/art-lifestyle/bubble-tea-in-taiwan/",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tch-0001",
+      "name": "CHICHA San Chen (Taiwan concept store)",
+      "name_zh": "吃茶三千 台灣概念店",
+      "region": "taichung",
+      "neighborhood": "Nantun",
+      "address": "台中市南屯區大英街607號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "CHICHA San Chen",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/68475",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "King pearl milk tea (國王珍珠奶茶)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/68475"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.9,
+          "evidence": "Taichung brand; this is its Taiwan concept store",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Pure tea focus; a Lishan qingxin oolong tea tree is planted in the shop",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "Lishan oolong bases",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "鳳眉紅茶 used in the King pearl milk tea",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:jasmine-green",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "松針綠茶 pine needle green tea",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "國王珍珠奶茶 King pearl milk tea",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:tapioca",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Pearls cooked for two hours",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Lishan oolong and 鳳眉 black tea",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tch-0002",
+      "name": "O'DAE (Meicun)",
+      "name_zh": "O'DAE 美村店",
+      "region": "taichung",
+      "neighborhood": "West District",
+      "address": "台中市西區美村路一段104號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": null,
+      "signature_drink": {
+        "name": "Wild four-season oolong (野香四季烏龍)",
+        "why": "Yam Travel's pick",
+        "source_url": "https://travel.yam.com/article/132857"
+      },
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Oolongs from a century-old Mingjian tea factory",
+          "source_url": "https://travel.yam.com/article/132857",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.85,
+          "evidence": "野香四季烏龍, 黃金桂花烏龍, 橙香高青烏龍",
+          "source_url": "https://travel.yam.com/article/132857",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:roasted",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Each tea roasted differently; 黑烏龍奶茶",
+          "source_url": "https://travel.yam.com/article/132857",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "Cold-brewed teas drawn from chilled tanks",
+          "source_url": "https://travel.yam.com/article/132857",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:brewed-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Cold-brewed in house, kept in refrigerated tanks",
+          "source_url": "https://travel.yam.com/article/132857",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Mingjian, Nantou tea factory founded 102 years ago",
+          "source_url": "https://travel.yam.com/article/132857",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Only source is Yam Travel, Nov 2023.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tch-0003",
+      "name": "Dun Dun Boiled Tea",
+      "name_zh": "吨吨煮茶",
+      "region": "taichung",
+      "neighborhood": "West District",
+      "address": "台中市西區美村路一段618號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": null,
+      "signature_drink": {
+        "name": "Shizuoka matcha fresh milk (靜岡抹茶鮮乳)",
+        "why": "Bella's pick",
+        "source_url": "https://www.bella.tw/articles/travel%26foodies/48078"
+      },
+      "tags": [
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "靜岡抹茶鮮乳, 菲菲烏龍奶茶",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:matcha",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Shizuoka matcha",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "菲菲烏龍奶茶",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:coffee",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Oolong milk tea with cold-brew black coffee",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:fresh-milk",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Wandan fresh milk (萬丹鮮乳)",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Only source is Bella, Sep 2024 (then newly opened).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tch-0004",
+      "name": "Camino",
+      "name_zh": "路上 Camino",
+      "region": "taichung",
+      "neighborhood": "North District / Yizhong",
+      "address": "台中市北區太平路77-1號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/68475",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Peach au lait (桃蔭歐蕾)",
+        "why": "Beauty321's pick; ask for low sugar",
+        "source_url": "https://www.beauty321.com/post/68475"
+      },
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Single shop",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "Brewed to order from 25 teas",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:brewed-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Each drink brewed to order",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "桃蔭歐蕾 au lait",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tch-0005",
+      "name": "Jin Lu Tang",
+      "name_zh": "津鹿堂鮮萃茶舖",
+      "region": "taichung",
+      "neighborhood": "West District",
+      "address": "台中市西區向上路一段27-12號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "sun": [],
+        "source_url": "https://www.beauty321.com/post/68475",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Muscat black tea (麝香津鹿紅茶)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/68475"
+      },
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "Fresh-brewed tea shop with selected teas",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "麝香津鹿紅茶 muscat black tea",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Pure cane sugar syrup boiled by hand",
+          "source_url": "https://www.beauty321.com/post/68475",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tch-0006",
+      "name": "Ba Yao He Cha (Jingcheng)",
+      "name_zh": "八曜和茶 精誠店",
+      "region": "taichung",
+      "neighborhood": "West District",
+      "address": "台中市西區精誠路25號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Ba Yao He Cha (八曜和茶)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": null,
+      "signature_drink": {
+        "name": "Grapefruit awakening 307 (柚香覺醒307)",
+        "why": "Top repeat order per TVBS",
+        "source_url": "https://supertaste.tvbs.com.tw/food/356662"
+      },
+      "tags": [
+        {
+          "tag": "shop:chain-taiwan",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Taiwanese chain",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fruit-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "柚香覺醒307, grapefruit with light-roasted oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "307 light-roasted oolong",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:buckwheat-barley",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "83蜂潮奶茶 uses golden buckwheat milk tea",
+          "source_url": "https://www.bella.tw/articles/travel%26foodies/48078",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "406極韻白奶茶, 83蜂潮奶茶",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:real-fruit",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Fresh grapefruit juice",
+          "source_url": "https://supertaste.tvbs.com.tw/food/356662",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tnn-0001",
+      "name": "Qingshan Tea House",
+      "name_zh": "青山茶行",
+      "region": "tainan",
+      "neighborhood": "West Central",
+      "address": "台南市中西區民生路二段117號1樓",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [],
+        "tue": [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        "sun": [],
+        "source_url": "https://www.funliday.com/posts/?p=92821",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": null,
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Single shop",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Tea-focused drinks",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "specialty",
+          "confidence": 0.65,
+          "evidence": "Syrup, tea, tea ice bricks and tea jelly all made in the shop",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tnn-0002",
+      "name": "Tryourteafirst",
+      "name_zh": "揣茶",
+      "region": "tainan",
+      "neighborhood": "North District",
+      "address": "台南市北區長北街66號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "tue": [],
+        "wed": [],
+        "thu": [],
+        "fri": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "source_url": "https://www.funliday.com/posts/?p=92821",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": null,
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Each tea brewed by a method suited to its type",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:brewed-tea",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Brewing method matched to each tea",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Tea ice bricks so ice doesn't dilute the drink",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "specialty",
+          "confidence": 0.65,
+          "evidence": "Tea-only menu focus",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Often sells out; go before noon (Funliday, Jul 2026).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tnn-0003",
+      "name": "Sweet & Fresh Drinks",
+      "name_zh": "甜又鮮飲料",
+      "region": "tainan",
+      "neighborhood": "West Central",
+      "address": "台南市中西區府前路一段367號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "source_url": "https://www.funliday.com/posts/?p=92821",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": null,
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Single shop",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Ingredients cooked fresh in the shop; no fructose or concentrated juice",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Funliday says it avoids creamer too; not a quality:fresh-milk claim, so untagged.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tnn-0004",
+      "name": "Xuanfuju",
+      "name_zh": "宣福居",
+      "region": "tainan",
+      "neighborhood": "West Central",
+      "address": "台南市中西區民生路二段125號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        "tue": [],
+        "wed": [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        "source_url": "https://www.funliday.com/posts/?p=92821",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Old-fashioned fresh milk tea (古早味鮮奶茶)",
+        "why": "Funliday's top pick",
+        "source_url": "https://www.funliday.com/posts/?p=92821"
+      },
+      "tags": [
+        {
+          "tag": "tea:black",
+          "level": "specialty",
+          "confidence": 0.65,
+          "evidence": "Old-fashioned black tea with cassia seed aroma",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.65,
+          "evidence": "古早味鮮奶茶, its viral top pick",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "tnn-0005",
+      "name": "Twinall Black Tea",
+      "name_zh": "雙全紅茶",
+      "region": "tainan",
+      "neighborhood": "West Central",
+      "address": "台南市中西區中正路131巷2號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "sat": [],
+        "sun": [],
+        "source_url": "https://www.funliday.com/posts/?p=92821",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Black tea, slightly sweet",
+        "why": "Owner says unsweetened is quite bitter",
+        "source_url": "https://www.funliday.com/posts/?p=92821"
+      },
+      "tags": [
+        {
+          "tag": "shop:independent",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Single old-style tea stand",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Sells only black tea",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Straight black tea, hot or cold",
+          "source_url": "https://www.funliday.com/posts/?p=92821",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "cyi-0001",
+      "name": "Yi Cha Gong Fang",
+      "name_zh": "一茶工房",
+      "region": "chiayi",
+      "neighborhood": "West District",
+      "address": "嘉義市西區垂楊路563號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/53742",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Super milk tea (超級奶茶)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/53742"
+      },
+      "tags": [
+        {
+          "tag": "shop:tea-house",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Teas brewed from the shop's own tea leaves",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:milk-tea",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "超級奶茶 super milk tea",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "葡萄柚金萱烏龍",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fruit-tea",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Grapefruit Jin Xuan oolong",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:brewed-tea",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Brewed from its own tea leaves",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "cyi-0002",
+      "name": "19.5 tea",
+      "name_zh": "19.5 tea",
+      "region": "chiayi",
+      "neighborhood": "West District",
+      "address": "嘉義市西區大統路227號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": {
+        "mon": [],
+        "tue": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/53742",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Four-season green oolong (四季青茶)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/53742"
+      },
+      "tags": [
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "四季青茶 four-season green oolong",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Brewed tea with no added flavoring",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fruit-tea",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "鳳梨青茶 pineapple oolong",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:real-fruit",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Real pineapple pulp",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "cyi-0003",
+      "name": "Yuan Xing Yu Xiang Wu",
+      "name_zh": "源興御香屋",
+      "region": "chiayi",
+      "neighborhood": "West District",
+      "address": "嘉義市西區中山路321號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/53742",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Red diamond grapefruit green tea (紅鑽葡萄柚綠茶)",
+        "why": "The shop's famous drink",
+        "source_url": "https://www.beauty321.com/post/53742"
+      },
+      "tags": [
+        {
+          "tag": "drink:fruit-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "紅鑽葡萄柚綠茶, nearly half a cup of grapefruit pulp",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:jasmine-green",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Green tea base",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:real-fruit",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "Real grapefruit pulp",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "option:adjustable-sugar",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Lowest sugar is 20%",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Phone reservations save time (Beauty321, 2023).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "cyi-0004",
+      "name": "Rongxing Tea",
+      "name_zh": "榮興茶行",
+      "region": "chiayi",
+      "neighborhood": "West District",
+      "address": "嘉義市西區民族路601號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "tue": [],
+        "wed": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/53742",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Pot-cooked fresh milk tea (鍋煮鮮奶茶)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/53742"
+      },
+      "tags": [
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "鍋煮鮮奶茶 pot-cooked fresh milk tea",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:hot-drinks",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Warm pot-cooked milk tea",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "cyi-0005",
+      "name": "Yanzhi",
+      "name_zh": "岩植",
+      "region": "chiayi",
+      "neighborhood": "East District",
+      "address": "嘉義市東區文化路156號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "23:59"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "23:59"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "23:59"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "23:59"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "23:59"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "23:59"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "23:59"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/53742",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Erqi Jin Xuan (二七金萱)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/53742"
+      },
+      "tags": [
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Lattes topped with a thick layer of fresh milk",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:buckwheat-barley",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "大麥焙煎 roasted barley tea",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "二七金萱 Jin Xuan",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:taro",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "大甲芋頭鮮奶 Dajia taro fresh milk",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "shop:late-night",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Open until midnight",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "cyi-0006",
+      "name": "Gu Yi",
+      "name_zh": "穀壹",
+      "region": "chiayi",
+      "neighborhood": "West District",
+      "address": "嘉義市西區北榮街76號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "unverified",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sat": [],
+        "sun": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "source_url": "https://www.beauty321.com/post/53742",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Red bean milk (紅豆沙牛奶)",
+        "why": "Beauty321's pick",
+        "source_url": "https://www.beauty321.com/post/53742"
+      },
+      "tags": [
+        {
+          "tag": "quality:fresh-milk",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "Fresh milk from a local Chiayi dairy, mixed 2:1 with bean paste",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:red-bean",
+          "level": "specialty",
+          "confidence": 0.7,
+          "evidence": "紅豆/綠豆沙牛奶 red or green bean milk",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:tapioca",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "Pearls can be added",
+          "source_url": "https://www.beauty321.com/post/53742",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "khh-0001",
+      "name": "Hope Milk Tea",
+      "name_zh": "希望奶茶",
+      "region": "kaohsiung",
+      "neighborhood": "Lingya",
+      "address": "高雄市苓雅區興中一路371號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "source_url": "https://travel.ettoday.net/article/3286693.htm",
+        "confidence": 0.7,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Wangyou fresh milk tea (忘憂鮮奶茶)",
+        "why": "ETtoday's pick, Dec 2026",
+        "source_url": "https://travel.ettoday.net/article/3286693.htm"
+      },
+      "tags": [
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "忘憂鮮奶茶",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:black",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Blend of three single-origin Ceylon black teas",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:fresh-milk",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Small-farm fresh milk",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Three single-origin Ceylon teas",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:tapioca",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Pearls added free",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "khh-0002",
+      "name": "Liuhuo Tea",
+      "name_zh": "流火茶坊",
+      "region": "kaohsiung",
+      "neighborhood": "Lingya",
+      "address": "高雄市苓雅區六合路56號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "source_url": "https://travel.ettoday.net/article/3286693.htm",
+        "confidence": 0.7,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Pistachio cheese foam green tea (開心果奶蓋青茶)",
+        "why": "ETtoday's pick, Dec 2026",
+        "source_url": "https://travel.ettoday.net/article/3286693.htm"
+      },
+      "tags": [
+        {
+          "tag": "drink:cheese-foam",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "芝士奶蓋 series; pistachio cheese foam",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:oolong",
+          "level": "offers",
+          "confidence": 0.65,
+          "evidence": "開心果奶蓋青茶",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "tea:buckwheat-barley",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "開心果奶蓋麥茶",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:fresh-milk",
+          "level": "offers",
+          "confidence": 0.8,
+          "evidence": "Chulu (初鹿) fresh milk; foam made with domestic fresh milk",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:real-fruit",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Taiwanese small-farm fruit",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "khh-0003",
+      "name": "Yudian Tea",
+      "name_zh": "御典茶",
+      "region": "kaohsiung",
+      "neighborhood": "Gushan / Xiziwan",
+      "address": "高雄市鼓山區鼓元街38號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": null,
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "source_url": "https://travel.ettoday.net/article/3286693.htm",
+        "confidence": 0.7,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Mongolian fresh milk tea (蒙古鮮奶茶)",
+        "why": "ETtoday's pick, Dec 2026",
+        "source_url": "https://travel.ettoday.net/article/3286693.htm"
+      },
+      "tags": [
+        {
+          "tag": "tea:roasted",
+          "level": "specialty",
+          "confidence": 0.8,
+          "evidence": "Pu'er peeled fresh from whole tea cakes",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "specialty",
+          "confidence": 0.75,
+          "evidence": "蒙古鮮奶茶 Mongolian fresh milk tea",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:loose-leaf",
+          "level": "offers",
+          "confidence": 0.75,
+          "evidence": "Whole pu'er cakes broken on site",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "topping:tapioca",
+          "level": "offers",
+          "confidence": 0.7,
+          "evidence": "Pearls added free",
+          "source_url": "https://travel.ettoday.net/article/3286693.htm",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "No ice in any drink (ETtoday).",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "khh-0004",
+      "name": "Shikou Tea (Zili)",
+      "name_zh": "十口茶 自立店",
+      "region": "kaohsiung",
+      "neighborhood": "Qianjin",
+      "address": "高雄市前金區自立二路119號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Shikou Tea (十口茶)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "source_url": "https://hoolee.tw/shikou-tea/",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Artisan Jin Xuan (職人金萱)",
+        "why": "Blogger's pick",
+        "source_url": "https://hoolee.tw/shikou-tea/"
+      },
+      "tags": [
+        {
+          "tag": "tea:oolong",
+          "level": "specialty",
+          "confidence": 0.6,
+          "evidence": "職人金萱 Jin Xuan from its own farm",
+          "source_url": "https://hoolee.tw/shikou-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:pure-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Blogger recommends the Jin Xuan unsweetened",
+          "source_url": "https://hoolee.tw/shikou-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "芝麻金萱歐蕾 Jin Xuan with fresh milk",
+          "source_url": "https://hoolee.tw/shikou-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Self-grown Jin Xuan",
+          "source_url": "https://hoolee.tw/shikou-tea/",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Source is a partnership post (Jul 2025), so capped at 0.6.",
+      "last_menu_scan": null,
+      "notes": ""
+    },
+    {
+      "id": "khh-0005",
+      "name": "Red Tea Mama (Mingcheng)",
+      "name_zh": "紅茶媽媽 明誠店",
+      "region": "kaohsiung",
+      "neighborhood": "Gushan",
+      "address": "高雄市鼓山區明誠三路668號",
+      "lat": null,
+      "lng": null,
+      "website": null,
+      "menu_urls": [],
+      "chain": "Red Tea Mama (紅茶媽媽)",
+      "ids": {
+        "osm": null,
+        "fsq": null,
+        "google_place_id": null
+      },
+      "status": "open",
+      "hours": {
+        "mon": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:30",
+            "19:30"
+          ]
+        ],
+        "source_url": "https://hoolee.tw/mama-tea/",
+        "confidence": 0.6,
+        "checked": "2026-12-15"
+      },
+      "signature_drink": {
+        "name": "Sun Moon Lake red jade black tea (日月潭紅玉紅茶)",
+        "why": "Blogger's pick, less sugar",
+        "source_url": "https://hoolee.tw/mama-tea/"
+      },
+      "tags": [
+        {
+          "tag": "tea:black",
+          "level": "specialty",
+          "confidence": 0.6,
+          "evidence": "Taiwan #18 red jade (台茶18號) from its own plantation",
+          "source_url": "https://hoolee.tw/mama-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:fresh-milk-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "紅玉鮮奶茶 red jade fresh milk tea",
+          "source_url": "https://hoolee.tw/mama-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "drink:cheese-foam",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "奶蓋金萱茶",
+          "source_url": "https://hoolee.tw/mama-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:named-tea",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "Sun Moon Lake Taiwan #18 red jade",
+          "source_url": "https://hoolee.tw/mama-tea/",
+          "checked": "2026-12-15"
+        },
+        {
+          "tag": "quality:house-made",
+          "level": "offers",
+          "confidence": 0.6,
+          "evidence": "House-made honey jelly",
+          "source_url": "https://hoolee.tw/mama-tea/",
+          "checked": "2026-12-15"
+        }
+      ],
+      "quality_notes": "",
+      "internal_notes": "Source is a blog post (Apr 2025), capped at 0.6.",
+      "last_menu_scan": null,
+      "notes": ""
     }
   ]
 }

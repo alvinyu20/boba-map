@@ -1,6 +1,6 @@
 """Validate data files against the taxonomy. Exits non-zero on errors."""
 import sys
-from common import load, REGIONS
+from common import load, REGIONS, GEOCODE_ONLY
 
 LEVELS = {"offers", "specialty"}
 STATUSES = {"open", "closed", "unverified", "moved"}
@@ -15,7 +15,7 @@ def main():
     changelog = load("changelog.json")["entries"]
     errors, warnings = [], []
     ids = set()
-    regions = set(REGIONS) | {"taipei"}
+    regions = set(REGIONS) | set(GEOCODE_ONLY)
 
     for s in shops:
         sid = s.get("id", "?")

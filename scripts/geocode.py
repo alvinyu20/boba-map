@@ -10,7 +10,7 @@ import time
 import urllib.parse
 import urllib.request
 
-from common import load, save, area_for, USER_AGENT
+from common import load, save, area_for, TAIWAN_REGIONS, USER_AGENT
 
 
 def nominatim(q):
@@ -35,7 +35,7 @@ def reverse(lat, lng, region=None):
     city = a.get("city") or a.get("town") or a.get("village") or a.get("hamlet") or a.get("suburb")
     if not street or not city:
         return None
-    if region == "taipei":
+    if region in TAIWAN_REGIONS:
         return f"{street}, {city}, Taiwan"
     return f"{street}, {city}, WA {a.get('postcode', '')}".strip()
 

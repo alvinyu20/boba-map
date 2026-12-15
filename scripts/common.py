@@ -17,7 +17,12 @@ REGIONS = {
 # bounding box from every REGIONS entry and a Taipei box would make it span the Pacific.
 GEOCODE_ONLY = {
     "taipei": (24.90, 121.35, 25.25, 121.70),  # Taipei City and nearby New Taipei
+    "taichung": (24.05, 120.50, 24.35, 120.80),
+    "tainan": (22.88, 120.10, 23.10, 120.32),
+    "chiayi": (23.42, 120.35, 23.52, 120.52),
+    "kaohsiung": (22.55, 120.25, 22.78, 120.42),
 }
+TAIWAN_REGIONS = set(GEOCODE_ONLY)
 USER_AGENT = "boba-map/0.1 (+https://github.com/alvinyu20/boba-map)"
 
 
